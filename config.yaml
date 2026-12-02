@@ -1,0 +1,5 @@
+seed: 42
+train_end: "2026-04-01"
+valid_end: "2026-05-01"
+block_budget: 0.005
+alert_budget: 0.02
