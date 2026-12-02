@@ -161,8 +161,7 @@ def test_no_future_leak():
         df2.iloc[:4].reset_index(drop=True)
     )
 
-    if os.path.exists("data/features.parquet"):
-        os.unlink("data/features.parquet")
+
 
 
 def test_streaming_equals_batch():
@@ -181,8 +180,6 @@ def test_streaming_equals_batch():
 
     pd.testing.assert_frame_equal(df_stream.reset_index(drop=True), df_batch.reset_index(drop=True))
 
-    if os.path.exists("data/features.parquet"):
-        os.unlink("data/features.parquet")
 
 
 def test_inflow_features():
