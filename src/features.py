@@ -17,8 +17,7 @@ class FeatureStore:
         self.payer_payee_success = set()
         self.payee_success_receipts = {}
         self.payee_payers = {}
-        self.payee_first_payer = {}
-        self.in_amt_by_payer = {}
+        self.in_amt_by_payee = {}
 
     def compute(self, txn):
         ts = txn["timestamp"]
@@ -89,12 +88,12 @@ class FeatureStore:
         features["r_payers_24h"] = len(set(p for t, _, p in payee_success if (ts - t).total_seconds() <= 86400))
 
         if len(payee_success) > 0:
-            first_payer_count = sum(1 for _, _, p in payee_success if (payee, p) in self.payee_first_payer)
-            features["r_new_payer_share"] = first_payer_count / len(payee_success)
+            unique_payers = len(set(p for _, _, p in payee_success))
+            features["r_new_payer_share"] = unique_payers / len(payee_success)
         else:
             features["r_new_payer_share"] = np.nan
 
-        in_amt_hist = self.in_amt_by_payer.get(payer, [])
+        in_amt_hist = self.in_amt_by_payee.get(payer, [])
         features["in_amt_1h"] = sum(amt for t, amt in in_amt_hist if (ts - t).total_seconds() <= 3600)
         features["in_amt_24h"] = sum(amt for t, amt in in_amt_hist if (ts - t).total_seconds() <= 86400)
 
@@ -157,20 +156,16 @@ class FeatureStore:
         if payee not in self.payee_success_receipts:
             self.payee_success_receipts[payee] = []
             self.payee_payers[payee] = set()
-            self.payee_first_payer[payee] = set()
 
         if status == "SUCCESS":
             self.payee_success_receipts[payee].append((ts, amount, payer))
             self.payee_payers[payee].add(payer)
 
-            if (payee, payer) not in self.payee_first_payer[payee]:
-                self.payee_first_payer[payee].add((payee, payer))
-
-        if payer not in self.in_amt_by_payer:
-            self.in_amt_by_payer[payer] = []
+        if payee not in self.in_amt_by_payee:
+            self.in_amt_by_payee[payee] = []
 
         if txn["txn_type"] == "P2P" and status == "SUCCESS":
-            self.in_amt_by_payer[payer].append((ts, amount))
+            self.in_amt_by_payee[payee].append((ts, amount))
 
 
 def build_matrix(transactions, users, payees):
