@@ -168,7 +168,7 @@ class FeatureStore:
             self.in_amt_by_payee[payee].append((ts, amount))
 
 
-def build_matrix(transactions, users, payees):
+def build_matrix(transactions, users, payees, out_path=None):
     store = FeatureStore(users, payees)
 
     feature_rows = []
@@ -179,7 +179,8 @@ def build_matrix(transactions, users, payees):
         store.update(txn)
 
     df = pd.DataFrame(feature_rows)
-    df.to_parquet("data/features.parquet", index=False)
+    if out_path is not None:
+        df.to_parquet(out_path, index=False)
     return df
 
 
@@ -190,7 +191,7 @@ def main():
 
     transactions = transactions.sort_values(["timestamp", "txn_id"]).reset_index(drop=True)
 
-    df = build_matrix(transactions, users, payees)
+    df = build_matrix(transactions, users, payees, out_path="data/features.parquet")
     print(f"Built feature matrix: {df.shape}")
     print(f"Columns: {list(df.columns)}")
 

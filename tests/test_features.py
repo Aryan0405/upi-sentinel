@@ -1,7 +1,6 @@
 import pandas as pd
 import numpy as np
 import sys
-import tempfile
 import os
 sys.path.insert(0, "src")
 from features import FeatureStore, build_matrix
@@ -149,27 +148,41 @@ def test_no_future_leak():
         "is_fraud": [0, 0, 0, 0, 0]
     })
 
-    with tempfile.NamedTemporaryFile(suffix=".parquet", delete=False) as tmp:
-        tmp_path = tmp.name
+    df1 = build_matrix(transactions, users, payees)
 
-    try:
-        df1 = build_matrix(transactions, users, payees)
+    transactions_modified = transactions.copy()
+    transactions_modified.loc[4, "amount"] = 9999.0
+    transactions_modified.loc[4, "status"] = "FAILED"
 
-        transactions_modified = transactions.copy()
-        transactions_modified.loc[4, "amount"] = 9999.0
-        transactions_modified.loc[4, "status"] = "FAILED"
+    df2 = build_matrix(transactions_modified, users, payees)
 
-        df2 = build_matrix(transactions_modified, users, payees)
+    pd.testing.assert_frame_equal(
+        df1.iloc[:4].reset_index(drop=True),
+        df2.iloc[:4].reset_index(drop=True)
+    )
 
-        pd.testing.assert_frame_equal(
-            df1.iloc[:4].reset_index(drop=True),
-            df2.iloc[:4].reset_index(drop=True)
-        )
-    finally:
-        if os.path.exists(tmp_path):
-            os.unlink(tmp_path)
-        if os.path.exists("data/features.parquet"):
-            os.unlink("data/features.parquet")
+    if os.path.exists("data/features.parquet"):
+        os.unlink("data/features.parquet")
+
+
+def test_streaming_equals_batch():
+    transactions, users, payees = load_data()
+
+    store = FeatureStore(users, payees)
+    streaming_feats = []
+    for _, txn in transactions.iterrows():
+        feats = store.compute(txn)
+        feats["txn_id"] = txn["txn_id"]
+        streaming_feats.append(feats)
+        store.update(txn)
+    df_stream = pd.DataFrame(streaming_feats)
+
+    df_batch = build_matrix(transactions, users, payees)
+
+    pd.testing.assert_frame_equal(df_stream.reset_index(drop=True), df_batch.reset_index(drop=True))
+
+    if os.path.exists("data/features.parquet"):
+        os.unlink("data/features.parquet")
 
 
 def test_inflow_features():
@@ -190,43 +203,53 @@ def test_inflow_features():
     })
 
     transactions = pd.DataFrame({
-        "txn_id": ["T1", "T2"],
+        "txn_id": ["T0", "T1", "T2"],
         "timestamp": pd.to_datetime([
+            "2026-01-01 09:00:00",
             "2026-01-01 10:00:00",
             "2026-01-01 10:30:00"
         ]),
-        "payer_id": ["A2", "A1"],
-        "payee_id": ["A1", "A2"],
-        "txn_type": ["P2P", "P2P"],
-        "initiation_mode": ["vpa_id", "vpa_id"],
-        "amount": [300.0, 600.0],
-        "status": ["SUCCESS", "SUCCESS"],
-        "failure_reason": ["", ""],
-        "payer_bank": ["ICICI", "HDFC"],
-        "psp_app": ["PhonePe", "GPay"],
-        "device_id": ["D2", "D1"],
-        "device_os": ["iOS", "Android"],
-        "network_type": ["5G", "4G"],
-        "txn_city": ["Mumbai", "Delhi"],
-        "latitude": [19.1, 28.6],
-        "longitude": [72.9, 77.2],
-        "is_fraud": [0, 0]
+        "payer_id": ["A1", "A2", "A1"],
+        "payee_id": ["A2", "A1", "A2"],
+        "txn_type": ["P2P", "P2P", "P2P"],
+        "initiation_mode": ["vpa_id", "vpa_id", "vpa_id"],
+        "amount": [500.0, 300.0, 600.0],
+        "status": ["SUCCESS", "SUCCESS", "SUCCESS"],
+        "failure_reason": ["", "", ""],
+        "payer_bank": ["HDFC", "ICICI", "HDFC"],
+        "psp_app": ["GPay", "PhonePe", "GPay"],
+        "device_id": ["D1", "D2", "D1"],
+        "device_os": ["Android", "iOS", "Android"],
+        "network_type": ["4G", "5G", "4G"],
+        "txn_city": ["Delhi", "Mumbai", "Delhi"],
+        "latitude": [28.6, 19.1, 28.6],
+        "longitude": [77.2, 72.9, 77.2],
+        "is_fraud": [0, 0, 0]
     })
 
     store = FeatureStore(users, payees)
 
-    feats_t1 = store.compute(transactions.iloc[0])
+    feats_t0 = store.compute(transactions.iloc[0])
     store.update(transactions.iloc[0])
 
-    feats_t2 = store.compute(transactions.iloc[1])
+    feats_t1 = store.compute(transactions.iloc[1])
     store.update(transactions.iloc[1])
 
-    assert feats_t2["in_amt_1h"] == 300.0, f"Expected in_amt_1h=300, got {feats_t2['in_amt_1h']}"
-    assert feats_t2["in_amt_24h"] == 300.0, f"Expected in_amt_24h=300, got {feats_t2['in_amt_24h']}"
-    assert feats_t2["out_in_ratio"] == 2.0, f"Expected out_in_ratio=2.0, got {feats_t2['out_in_ratio']}"
+    feats_t2 = store.compute(transactions.iloc[2])
+    store.update(transactions.iloc[2])
 
-    assert feats_t1["in_amt_1h"] == 0.0, f"Expected in_amt_1h=0 for first txn, got {feats_t1['in_amt_1h']}"
-    assert feats_t1["in_amt_24h"] == 0.0, f"Expected in_amt_24h=0 for first txn, got {feats_t1['in_amt_24h']}"
+    # T0: A1 pays A2 (A1 is payer, no inflow for A1 yet)
+    assert feats_t0["in_amt_1h"] == 0.0, f"Expected in_amt_1h=0 for T0, got {feats_t0['in_amt_1h']}"
+    assert feats_t0["in_amt_24h"] == 0.0, f"Expected in_amt_24h=0 for T0, got {feats_t0['in_amt_24h']}"
+
+    # T1: A2 pays A1 (A2 is payer, A2 received 500 in T0)
+    assert feats_t1["in_amt_1h"] == 500.0, f"Expected in_amt_1h=500 for T1, got {feats_t1['in_amt_1h']}"
+    assert feats_t1["in_amt_24h"] == 500.0, f"Expected in_amt_24h=500 for T1, got {feats_t1['in_amt_24h']}"
+
+    # T2: A1 pays A2 (A1 is payer, A1 received 300 in T1; A1's own T0 payment does NOT count)
+    assert feats_t2["in_amt_1h"] == 300.0, f"Expected in_amt_1h=300 for T2, got {feats_t2['in_amt_1h']}"
+    assert feats_t2["in_amt_24h"] == 300.0, f"Expected in_amt_24h=300 for T2, got {feats_t2['in_amt_24h']}"
+    assert feats_t2["out_in_ratio"] == 2.0, f"Expected out_in_ratio=2.0, got {feats_t2['out_in_ratio']}"
 
 
 def test_r_new_payer_share():
@@ -380,6 +403,8 @@ if __name__ == "__main__":
     print("test_status_label_no_effect_with_history passed")
     test_no_future_leak()
     print("test_no_future_leak passed")
+    test_streaming_equals_batch()
+    print("test_streaming_equals_batch passed")
     test_inflow_features()
     print("test_inflow_features passed")
     test_r_new_payer_share()

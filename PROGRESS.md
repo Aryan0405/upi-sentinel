@@ -38,8 +38,8 @@ python -m pytest tests/test_data.py -v
 **Date:** 2026-12-02
 
 ### What was built:
-- `src/features.py` - FeatureStore class with compute() and update() methods, build_matrix() function
-- `tests/test_features.py` - 6 tests covering: earlier rows unchanged, status/label no effect with history, no future leak, inflow features, r_new_payer_share, handmade example
+- `src/features.py` - FeatureStore class with compute() and update() methods, build_matrix() function with optional out_path
+- `tests/test_features.py` - 7 tests: earlier_rows_unchanged, status_label_no_effect_with_history, no_future_leak, streaming_equals_batch, inflow_features, r_new_payer_share, handmade_example
 - `data/features.parquet` - 100,000 rows x 33 columns feature matrix
 
 ### Command outputs:
@@ -50,8 +50,8 @@ Columns: ['amount', 'log_amount', 'hour', 'day_of_week', 'txn_type', 'initiation
 ```
 
 ```
-python -m pytest tests/test_features.py -v
-6 passed in 33.61s
+python -m pytest tests/ -v
+15 passed in 101.07s
 ```
 
 ### Decisions:
@@ -61,33 +61,30 @@ python -m pytest tests/test_features.py -v
 - All features computed using only earlier transactions (timestamp, txn_id order) per hard rules
 - Inflow features (in_amt_1h, in_amt_24h, out_in_ratio) keyed by payee_id (recipient), not payer_id
 - r_new_payer_share = unique earlier payers / earlier successful receipts
+- build_matrix has out_path argument (default None); only main() writes data/features.parquet
+- Tests never write or delete data/features.parquet
 
-### Open problems:
-- None for Phase 2
+### Fix: Inflow and new payer share features (2026-12-02)
 
-## Fix: Inflow and new payer share features
-
-**Date:** 2026-12-02
-
-### Issue:
+**Issue:**
 - Inflow history was incorrectly keyed by payer_id instead of payee_id
 - r_new_payer_share calculation was wrong (used first_payer set instead of unique payers)
 
-### Fix:
+**Fix:**
 - Changed `in_amt_by_payer` to `in_amt_by_payee` keyed by recipient (payee_id)
 - Fixed r_new_payer_share to compute unique payers / total successful receipts
 - Added tests that failed before fix: test_inflow_features, test_r_new_payer_share
 - Strengthened test_status_label_no_effect to use store with history
 - Added test_no_future_leak that modifies later rows and verifies earlier rows unchanged
-- Tests use temp files to avoid overwriting data/features.parquet
+- Restored test_streaming_equals_batch comparing build_matrix with per-row FeatureStore
+- Updated test_inflow_features: added earlier payment BY A1 (T0), confirmed it does not count as inflow for A1
+- Removed tempfile cleanup code from tests
 
-### Command outputs:
-```
-python -m pytest tests/test_features.py::test_inflow_features tests/test_features.py::test_r_new_payer_share -v
-2 passed
-```
-
+### Final verification:
 ```
 python -m pytest tests/ -v
-14 passed
+15 passed
+python -m src.features
+Built feature matrix: (100000, 33)
+data/features.parquet exists with 100000 rows
 ```
