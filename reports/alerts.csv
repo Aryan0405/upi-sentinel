@@ -1,0 +1,821 @@
+txn_id,score,calibrated_probability,tier,reason_1,reason_2,reason_3
+T0065235,0.6384244844027429,0.1891891891891892,REVIEW,"The payment amount is Rs 12,521.",The receiver has 10 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0065447,0.942149448126614,0.7727272727272727,REVIEW,"The receiver got Rs 7,869 in the previous 24 hours.","The payment amount is Rs 6,500.","The receiver is a person, not a merchant."
+T0065468,0.9267059945355417,0.7727272727272727,REVIEW,The amount is 0.4 times the money the payer received in the previous 24 hours.,"The receiver is a person, not a merchant.","The payment amount is Rs 6,185."
+T0065508,0.8421352330023449,0.5605595071916082,REVIEW,The receiver's account is 5 days old.,"The payment amount is Rs 1,999.",The receiver is a entertainment merchant.
+T0065598,0.9852835327096084,1.0,BLOCK,The receiver's account is 5 days old.,"The receiver got Rs 1,999 in the previous 24 hours.","The payment amount is Rs 1,999."
+T0065781,0.952044022868676,0.84,REVIEW,"The payment amount is Rs 41,000.","The receiver got Rs 6,500 in the previous 24 hours.",The receiver's account is 103 days old.
+T0065786,0.8102343334883332,0.4375,REVIEW,"The payment amount is Rs 38,496.","The receiver is a person, not a merchant.","The payer received Rs 41,000 in the previous hour."
+T0066063,0.7237640487327118,0.3448275862068966,REVIEW,"The payment amount is Rs 6,275.",The receiver has 9 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0066307,0.7319539382585244,0.3448275862068966,REVIEW,"The payment amount is Rs 3,450.",The receiver has 8 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0066355,0.5761864770933132,0.1891891891891892,REVIEW,"The payment amount is Rs 3,238.","The receiver is a person, not a merchant.",The receiver's account is 166 days old.
+T0066369,0.6591070861963333,0.1891891891891892,REVIEW,"The payment amount is Rs 3,100.",The receiver has 11 earlier successful receipts.,The receiver's account is 134 days old.
+T0066425,0.8288186708750156,0.4375,REVIEW,"The receiver is a person, not a merchant.",The receiver's account is 130 days old.,The receiver has 6 earlier successful receipts.
+T0066622,0.6735453162883335,0.1891891891891892,REVIEW,"The payment amount is Rs 27,943.","The receiver is a person, not a merchant.",The receiver has 6 earlier successful receipts.
+T0066657,0.9400450089259135,0.7727272727272727,REVIEW,"The payment amount is Rs 9,497.","The receiver is a person, not a merchant.",The receiver has 13 earlier successful receipts.
+T0066673,0.8581423603326784,0.660377358490566,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 9,265.","The payer received Rs 9,497 in the previous hour."
+T0066874,0.650951984780359,0.1891891891891892,REVIEW,The receiver's account is 82 days old.,"The payment amount is Rs 4,642.","The receiver is a person, not a merchant."
+T0066931,0.9589438351918342,0.84,BLOCK,The receiver's account is 7 days old.,"The payment amount is Rs 4,040.",The receiver is a entertainment merchant.
+T0067002,0.9507189856814514,0.7899859797506187,REVIEW,"The receiver is a person, not a merchant.","The receiver got Rs 1,138 in the previous 24 hours.",The payer's previous attempt was 172 seconds earlier.
+T0067058,0.7496861906139075,0.3448275862068966,REVIEW,The receiver has 11 earlier successful receipts.,"The receiver is a person, not a merchant.",This device is new for this payer.
+T0067059,0.9856359238050857,1.0,BLOCK,"The payment amount is Rs 4,061.",The payer's previous attempt was 424 seconds earlier.,"The receiver is a person, not a merchant."
+T0067061,0.6791948871742292,0.1891891891891892,REVIEW,"The receiver is a person, not a merchant.","The payer received Rs 4,161 in the previous hour.",The receiver's account is 114 days old.
+T0067062,0.9297646005639908,0.7727272727272727,REVIEW,"The payment amount is Rs 3,817.","The receiver is a person, not a merchant.",The amount is 0.9 times the money the payer received in the previous 24 hours.
+T0067072,0.6811218661078517,0.1891891891891892,REVIEW,"The payment amount is Rs 34,578.","The receiver is a person, not a merchant.",The payer has never successfully paid this receiver before.
+T0067235,0.5622659534350719,0.1891891891891892,REVIEW,"The payment amount is Rs 9,000.",The receiver's account is 160 days old.,"The receiver is a person, not a merchant."
+T0067238,0.8282268777815044,0.4375,REVIEW,"The payment amount is Rs 19,378.",The receiver has 9 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0067263,0.6239249990278531,0.1891891891891892,REVIEW,"The payment amount is Rs 5,316.","The receiver is a person, not a merchant.",The payer first used this device 8829 minutes ago.
+T0067403,0.6143251457713788,0.1891891891891892,REVIEW,"The payment amount is Rs 8,818.","The receiver is a person, not a merchant.",The payment type is P2P.
+T0067404,0.9694443903758302,0.9130434782608695,BLOCK,"The receiver got Rs 8,818 in the previous 24 hours.","The payment amount is Rs 8,500.",The payer's previous attempt was 115 seconds earlier.
+T0067409,0.9795157728815316,0.9130434782608695,BLOCK,"The receiver got Rs 17,318 in the previous 24 hours.","The payment amount is Rs 8,314.",The payer's previous attempt was 220 seconds earlier.
+T0067411,0.8400344404491232,0.47603891312207863,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 8,545.",The payment type is P2P.
+T0067441,0.9396911043018008,0.7727272727272727,REVIEW,"The payment amount is Rs 7,403.","The receiver is a person, not a merchant.","The payer received Rs 25,632 in the previous hour."
+T0067614,0.8984825346925528,0.660377358490566,REVIEW,"The payment amount is Rs 3,050.","The receiver is a person, not a merchant.",The receiver's account is 165 days old.
+T0067680,0.9608299192565697,0.84,BLOCK,The receiver's account is 9 days old.,"The payment amount is Rs 2,892.",The receiver is a entertainment merchant.
+T0067746,0.8967468844055564,0.660377358490566,REVIEW,The receiver's account is 129 days old.,"The receiver is a person, not a merchant.","The payment amount is Rs 2,546."
+T0067750,0.9832637464967763,1.0,BLOCK,"The payment amount is Rs 4,664.","The receiver got Rs 2,546 in the previous 24 hours.",The payer's previous attempt was 93 seconds earlier.
+T0067771,0.915037399690634,0.660377358490566,REVIEW,"The payment amount is Rs 17,889.","The receiver is a person, not a merchant.",The receiver has 9 earlier successful receipts.
+T0067795,0.7644143058439056,0.4375,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 2,336.","The payer received Rs 7,211 in the previous hour."
+T0067801,0.9108336746431873,0.660377358490566,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 16,237.","The receiver got Rs 8,545 in the previous 24 hours."
+T0067809,0.9099891388613324,0.660377358490566,REVIEW,"The receiver got Rs 24,782 in the previous 24 hours.","The receiver is a person, not a merchant.",The receiver's account is 118 days old.
+T0067838,0.8154696023159316,0.4375,REVIEW,"The payment amount is Rs 4,513.","The receiver is a person, not a merchant.",The amount is 0.6 times the money the payer received in the previous 24 hours.
+T0067920,0.7200923778197377,0.3448275862068966,REVIEW,The receiver's account is 166 days old.,"The receiver got Rs 3,050 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0067960,0.9716496525483188,0.9130434782608695,BLOCK,The receiver's account is 9 days old.,"The payment amount is Rs 2,897.","The receiver got Rs 2,892 in the previous 24 hours."
+T0067980,0.5818235132556676,0.1891891891891892,REVIEW,The receiver's account is 129 days old.,"The receiver is a person, not a merchant.","The payment amount is Rs 1,200."
+T0068194,0.7105346580558378,0.3448275862068966,REVIEW,"The receiver is a person, not a merchant.",The receiver's account is 165 days old.,The receiver has 7 earlier successful receipts.
+T0068209,0.8408678461518613,0.5095690896206237,REVIEW,"The payment amount is Rs 21,532.",The receiver has 11 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0068218,0.6197736107801743,0.1891891891891892,REVIEW,The receiver has 8 earlier successful receipts.,"The receiver is a person, not a merchant.","The payment amount is Rs 1,525."
+T0068226,0.5629752803361355,0.1891891891891892,REVIEW,"The receiver is a person, not a merchant.",The receiver's account is 92 days old.,The receiver has 7 earlier successful receipts.
+T0068261,0.7470801194053931,0.3448275862068966,REVIEW,"The receiver got Rs 1,947 in the previous 24 hours.",The receiver has 18 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0068320,0.8086104825705267,0.4375,REVIEW,The receiver's account is 18 days old.,The payment amount is Rs 999.,The receiver got Rs 999 in the previous 24 hours.
+T0068335,0.9832633653305884,1.0,BLOCK,The receiver's account is 10 days old.,"The receiver got Rs 2,897 in the previous 24 hours.","The payment amount is Rs 2,000."
+T0068389,0.9119569767439178,0.660377358490566,REVIEW,"The payment amount is Rs 46,425.",The receiver has 8 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0068436,0.9280511611733897,0.7727272727272727,REVIEW,The receiver's account is 18 days old.,"The receiver got Rs 1,998 in the previous 24 hours.","The payment amount is Rs 1,300."
+T0068498,0.9825355710897947,1.0,BLOCK,The receiver's account is 10 days old.,"The receiver got Rs 4,897 in the previous 24 hours.","The payment amount is Rs 1,999."
+T0068693,0.8935856287507816,0.660377358490566,REVIEW,"The receiver got Rs 2,569 in the previous 24 hours.",The receiver's account is 130 days old.,"The receiver is a person, not a merchant."
+T0068698,0.9731238935875185,0.9130434782608695,BLOCK,"The payment amount is Rs 19,999.","The receiver got Rs 3,362 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0068721,0.9812457718700944,1.0,BLOCK,The receiver's account is 10 days old.,"The receiver got Rs 3,999 in the previous 24 hours.","The payment amount is Rs 1,999."
+T0068724,0.5399852116646487,0.1891891891891892,REVIEW,"The payment amount is Rs 20,500.","The receiver is a person, not a merchant.",The payment type is P2P.
+T0068935,0.9895987419562763,1.0,BLOCK,The receiver's account is 11 days old.,"The payment amount is Rs 3,837.","The receiver got Rs 3,998 in the previous 24 hours."
+T0069123,0.9821602047828893,1.0,BLOCK,The receiver's account is 11 days old.,"The receiver got Rs 5,836 in the previous 24 hours.","The payment amount is Rs 1,999."
+T0069162,0.7417984923151566,0.3448275862068966,REVIEW,The receiver's account is 19 days old.,"The payment amount is Rs 1,600.",The payer has never successfully paid this receiver before.
+T0069179,0.9531522196869573,0.84,REVIEW,"The payment amount is Rs 6,500.",The receiver has 14 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0069207,0.97207113014074,0.9130434782608695,BLOCK,"The receiver is a person, not a merchant.","The payment amount is Rs 5,864.",The amount is 0.9 times the money the payer received in the previous 24 hours.
+T0069284,0.5385271758380913,0.1891891891891892,REVIEW,The payer's previous attempt was 382 seconds earlier.,"The receiver got Rs 1,200 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0069332,0.6169003634225623,0.1891891891891892,REVIEW,"The receiver is a person, not a merchant.",The receiver has 7 earlier successful receipts.,"The payment amount is Rs 1,434."
+T0069344,0.9233003898572432,0.7727272727272727,REVIEW,"The receiver is a person, not a merchant.",The receiver has 10 earlier successful receipts.,"The payment amount is Rs 2,400."
+T0069389,0.9874878157713851,1.0,BLOCK,The receiver's account is 12 days old.,"The receiver got Rs 5,836 in the previous 24 hours.","The payment amount is Rs 1,999."
+T0069409,0.886461628310035,0.660377358490566,REVIEW,The payer's previous attempt was 89 seconds earlier.,"The receiver got Rs 1,100 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0069410,0.9676329534810537,0.9130434782608695,BLOCK,"The receiver got Rs 2,833 in the previous 24 hours.",The payer's previous attempt was 100 seconds earlier.,"The payment amount is Rs 2,270."
+T0069413,0.8868345548870396,0.660377358490566,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 2,033.","The receiver got Rs 5,864 in the previous 24 hours."
+T0069414,0.9720582757134364,0.9130434782608695,BLOCK,"The receiver got Rs 5,103 in the previous 24 hours.",The payer's previous attempt was 234 seconds earlier.,"The payment amount is Rs 2,801."
+T0069420,0.8252811552460245,0.4375,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 2,465.",The amount is 0.3 times the money the payer received in the previous 24 hours.
+T0069424,0.8890749727957012,0.660377358490566,REVIEW,"The payer received Rs 7,904 in the previous hour.",The amount is 0.2 times the money the payer received in the previous 24 hours.,"The receiver is a person, not a merchant."
+T0069460,0.7936950478715612,0.4375,REVIEW,"The payment amount is Rs 11,500.",The receiver has 10 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0069478,0.7871146013080268,0.4375,REVIEW,The receiver's account is 14 days old.,"The payment amount is Rs 1,500.",The payer first used this device 177157 minutes ago.
+T0069539,0.8372724799205433,0.4375,REVIEW,The receiver's account is 14 days old.,"The receiver got Rs 1,500 in the previous 24 hours.","The payment amount is Rs 1,500."
+T0069567,0.9613637438724976,0.84,BLOCK,The receiver's account is 14 days old.,"The receiver got Rs 3,000 in the previous 24 hours.","The payment amount is Rs 1,500."
+T0069638,0.9876753180070055,1.0,BLOCK,The receiver's account is 12 days old.,"The receiver got Rs 3,998 in the previous 24 hours.","The payment amount is Rs 2,000."
+T0069672,0.797128466876491,0.4375,REVIEW,"The receiver is a person, not a merchant.",The receiver's account is 117 days old.,"The payment amount is Rs 2,878."
+T0069673,0.6365494258737019,0.1891891891891892,REVIEW,"The receiver is a person, not a merchant.",The receiver's account is 117 days old.,The receiver has 6 earlier successful receipts.
+T0069675,0.6475775706006838,0.1891891891891892,REVIEW,"The payment amount is Rs 8,198.","The receiver is a person, not a merchant.",The receiver's account is 117 days old.
+T0069754,0.6525761522567504,0.1891891891891892,REVIEW,This device is new for this payer.,"The payment amount is Rs 1,988.","The receiver is a person, not a merchant."
+T0069840,0.7386252787022077,0.3448275862068966,REVIEW,The receiver has 25 earlier successful receipts.,"The receiver is a person, not a merchant.",The payment type is P2P.
+T0069851,0.978758796502058,0.9130434782608695,BLOCK,"The receiver is a person, not a merchant.","The receiver got Rs 8,198 in the previous 24 hours.",The receiver's account is 117 days old.
+T0069852,0.9857555033973799,1.0,BLOCK,"The receiver is a person, not a merchant.","The receiver got Rs 8,198 in the previous 24 hours.",The payer first used this device 1 minute ago.
+T0069854,0.9885081318037969,1.0,BLOCK,"The payment amount is Rs 16,205.","The receiver is a person, not a merchant.","The receiver got Rs 8,199 in the previous 24 hours."
+T0069856,0.980108913231446,0.9596833577883235,BLOCK,The payer first used this device 7 minutes ago.,"The payment amount is Rs 1,855.","The receiver is a person, not a merchant."
+T0069860,0.8428876739611253,0.5908322519901519,REVIEW,"The payment amount is Rs 4,800.",The receiver has 10 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0069868,0.9803909163237285,1.0,BLOCK,"The payment amount is Rs 4,796.",This device is new for this payer.,"The receiver is a person, not a merchant."
+T0069869,0.9894608343923582,1.0,BLOCK,"The payment amount is Rs 5,829.",The payer first used this device 0 minutes ago.,"The receiver is a person, not a merchant."
+T0069870,0.9860611051417263,1.0,BLOCK,The payer first used this device 2 minutes ago.,"The payment amount is Rs 9,668.","The receiver is a person, not a merchant."
+T0069871,0.991423624780488,1.0,BLOCK,"The payment amount is Rs 12,768.","The receiver is a person, not a merchant.",The payer first used this device 4 minutes ago.
+T0069872,0.9713686671080304,0.9130434782608695,BLOCK,"The payment amount is Rs 3,651.",The payer's previous attempt was 1042 seconds earlier.,The payer first used this device 21 minutes ago.
+T0069873,0.9843064383866914,1.0,BLOCK,"The payment amount is Rs 4,999.",The payer's previous attempt was 564 seconds earlier.,"The receiver got Rs 3,651 in the previous 24 hours."
+T0069874,0.9848346227126002,1.0,BLOCK,"The receiver got Rs 8,650 in the previous 24 hours.","The payment amount is Rs 2,202.",The payer's previous attempt was 1580 seconds earlier.
+T0069888,0.9443975578534544,0.7727272727272727,REVIEW,"The payment amount is Rs 20,500.","The receiver is a person, not a merchant.",The receiver's account is 119 days old.
+T0069914,0.8566057454872813,0.660377358490566,REVIEW,The receiver's account is 21 days old.,"The payment amount is Rs 1,000.",The payer has never successfully paid this receiver before.
+T0070071,0.9399918524253457,0.7727272727272727,REVIEW,The receiver's account is 21 days old.,"The payment amount is Rs 1,000.","The receiver got Rs 1,000 in the previous 24 hours."
+T0070079,0.8372701005889133,0.4375,REVIEW,"The payment amount is Rs 11,622.","The receiver is a person, not a merchant.",The receiver has 7 earlier successful receipts.
+T0070086,0.9706288124724958,0.9130434782608695,BLOCK,"The receiver got Rs 11,622 in the previous 24 hours.","The payment amount is Rs 11,500.",The payer's previous attempt was 387 seconds earlier.
+T0070088,0.962113636555347,0.84,BLOCK,"The receiver got Rs 23,122 in the previous 24 hours.","The payment amount is Rs 14,413.","The receiver is a person, not a merchant."
+T0070136,0.7937479703524517,0.4375,REVIEW,"The receiver got Rs 1,461 in the previous 24 hours.",The payer's previous attempt was 45 seconds earlier.,"The receiver is a person, not a merchant."
+T0070141,0.9107300324017246,0.660377358490566,REVIEW,"The receiver got Rs 2,761 in the previous 24 hours.",The payer's previous attempt was 134 seconds earlier.,"The receiver is a person, not a merchant."
+T0070145,0.9302412473038597,0.7727272727272727,REVIEW,"The receiver got Rs 4,142 in the previous 24 hours.",The payer's previous attempt was 364 seconds earlier.,"The payment amount is Rs 2,023."
+T0070223,0.7893849304417476,0.4375,REVIEW,"The payment amount is Rs 18,632.",The receiver has 10 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0070280,0.712687256942196,0.3448275862068966,REVIEW,"The payment amount is Rs 8,500.",The receiver has 17 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0070408,0.9240524192730056,0.7727272727272727,REVIEW,The receiver's account is 21 days old.,"The receiver got Rs 2,000 in the previous 24 hours.",The payment amount is Rs 999.
+T0070459,0.8521044309752326,0.660377358490566,REVIEW,"The payment amount is Rs 19,680.",The receiver has 13 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0070692,0.9541007082167907,0.84,REVIEW,The receiver's account is 22 days old.,"The payment amount is Rs 1,900.",The receiver got Rs 999 in the previous 24 hours.
+T0070710,0.8156747127123373,0.4375,REVIEW,"The payment amount is Rs 95,000.","The receiver is a person, not a merchant.",The receiver has 6 earlier successful receipts.
+T0070739,0.5358468770190127,0.1891891891891892,REVIEW,"The payment amount is Rs 6,449.","The receiver is a person, not a merchant.",The receiver's account is 227 days old.
+T0070741,0.8975491283848211,0.660377358490566,REVIEW,The receiver has 13 earlier successful receipts.,"The payment amount is Rs 6,208.","The receiver is a person, not a merchant."
+T0070742,0.6639081871511917,0.1891891891891892,REVIEW,"The payment amount is Rs 6,021.","The receiver is a person, not a merchant.",The payment type is P2P.
+T0070769,0.800289193155452,0.4375,REVIEW,"The receiver got Rs 10,000 in the previous 24 hours.","The payment amount is Rs 17,000.","The receiver is a person, not a merchant."
+T0070775,0.867954573311845,0.660377358490566,REVIEW,"The receiver got Rs 27,000 in the previous 24 hours.","The payment amount is Rs 19,000.","The receiver is a person, not a merchant."
+T0070781,0.8778958776822392,0.660377358490566,REVIEW,"The receiver got Rs 46,000 in the previous 24 hours.","The receiver is a person, not a merchant.",The payer's previous attempt was 279 seconds earlier.
+T0070785,0.8550390883050686,0.660377358490566,REVIEW,"The receiver got Rs 70,018 in the previous 24 hours.","The receiver is a person, not a merchant.",The payer's previous attempt was 295 seconds earlier.
+T0070788,0.6361235421533318,0.1891891891891892,REVIEW,The receiver has 11 earlier successful receipts.,"The receiver is a person, not a merchant.","The payment amount is Rs 1,700."
+T0070798,0.6537047345104076,0.1891891891891892,REVIEW,The receiver has 9 earlier successful receipts.,"The receiver is a person, not a merchant.",The payment type is P2P.
+T0070823,0.6033116779796469,0.1891891891891892,REVIEW,The receiver's account is 144 days old.,"The receiver is a person, not a merchant.","The payment amount is Rs 1,978."
+T0070871,0.6172906499273886,0.1891891891891892,REVIEW,The receiver's account is 16 days old.,"The payment amount is Rs 1,500.",The payer first used this device 59533 minutes ago.
+T0070925,0.7932374735512357,0.4375,REVIEW,"The receiver got Rs 3,605 in the previous 24 hours.",The receiver has 16 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0071066,0.6157268598668916,0.1891891891891892,REVIEW,"The payment amount is Rs 8,445.","The receiver is a person, not a merchant.",The receiver's account is 215 days old.
+T0071069,0.9582917306940019,0.84,BLOCK,"The payment amount is Rs 8,014.","The receiver is a person, not a merchant.",The amount is 0.9 times the money the payer received in the previous 24 hours.
+T0071082,0.8966635922889468,0.660377358490566,REVIEW,The receiver's account is 15 days old.,"The payment amount is Rs 4,500.",The receiver is a entertainment merchant.
+T0071127,0.8968316333462929,0.660377358490566,REVIEW,The receiver's account is 17 days old.,"The receiver got Rs 1,500 in the previous 24 hours.","The payment amount is Rs 1,499."
+T0071178,0.9740295140593269,0.9130434782608695,BLOCK,"The payment amount is Rs 5,406.",The payer's previous attempt was 84 seconds earlier.,The payer first used this device 1 minute ago.
+T0071297,0.5664722706291947,0.1891891891891892,REVIEW,"The payment amount is Rs 4,600.","The receiver is a person, not a merchant.",The receiver has 8 earlier successful receipts.
+T0071332,0.7093659812494183,0.3448275862068966,REVIEW,"The payment amount is Rs 8,094.","The receiver got Rs 2,200 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0071340,0.616102971479242,0.1891891891891892,REVIEW,"The payment amount is Rs 6,000.",The receiver has 9 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0071371,0.9317955123281126,0.7727272727272727,REVIEW,"The payment amount is Rs 6,947.","The receiver is a person, not a merchant.","The payer received Rs 8,094 in the previous hour."
+T0071439,0.9463702000829244,0.7727272727272727,REVIEW,The receiver's account is 17 days old.,"The receiver got Rs 1,499 in the previous 24 hours.","The payment amount is Rs 1,500."
+T0071467,0.6888080957075456,0.3448275862068966,REVIEW,"The payment amount is Rs 3,000.","The receiver is a person, not a merchant.",The payer has never successfully paid this receiver before.
+T0071581,0.8227055549780378,0.4375,REVIEW,"The payment amount is Rs 17,500.",The receiver has 11 earlier successful receipts.,The payment type is P2P.
+T0071613,0.5591892758164384,0.1891891891891892,REVIEW,"The payment amount is Rs 7,264.",The receiver has 8 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0071681,0.9547538208381909,0.84,REVIEW,"The payment amount is Rs 17,500.",The payer's previous attempt was 966 seconds earlier.,"The receiver got Rs 2,700 in the previous 24 hours."
+T0071685,0.9661624779036383,0.9130434782608695,BLOCK,"The receiver got Rs 20,200 in the previous 24 hours.",The payer's previous attempt was 440 seconds earlier.,"The payment amount is Rs 15,000."
+T0071744,0.5369246610142596,0.1891891891891892,REVIEW,"The payment amount is Rs 2,051.","The receiver is a person, not a merchant.",This device is new for this payer.
+T0071767,0.7598228107044959,0.4375,REVIEW,"The payment amount is Rs 4,123.",The receiver's account is 139 days old.,"The receiver is a person, not a merchant."
+T0071769,0.974838268904742,0.9130434782608695,BLOCK,"The receiver got Rs 4,123 in the previous 24 hours.","The payment amount is Rs 4,900.",The payer's previous attempt was 484 seconds earlier.
+T0071775,0.7823609166313297,0.4375,REVIEW,"The payment amount is Rs 13,385.",The receiver has 12 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0071813,0.9128236537674429,0.660377358490566,REVIEW,"The receiver is a person, not a merchant.",The receiver's account is 137 days old.,"The payment amount is Rs 2,100."
+T0071894,0.9468292718577616,0.7727272727272727,REVIEW,The receiver's account is 18 days old.,"The receiver got Rs 1,500 in the previous 24 hours.","The payment amount is Rs 1,500."
+T0071991,0.9228980989282407,0.7727272727272727,REVIEW,The receiver's account is 16 days old.,"The payment amount is Rs 2,000.",The receiver is a entertainment merchant.
+T0072010,0.9470946540404755,0.7727272727272727,REVIEW,The receiver's account is 18 days old.,"The receiver got Rs 1,500 in the previous 24 hours.","The payment amount is Rs 1,500."
+T0072124,0.7224888400449592,0.3448275862068966,REVIEW,"The payment amount is Rs 13,172.",The receiver's account is 165 days old.,"The receiver is a person, not a merchant."
+T0072131,0.98113412832175,1.0,BLOCK,"The receiver is a person, not a merchant.","The payment amount is Rs 8,861.",This device is new for this payer.
+T0072135,0.9832042091070967,1.0,BLOCK,The payer first used this device 1 minute ago.,"The receiver is a person, not a merchant.",The receiver has 7 earlier successful receipts.
+T0072137,0.9784512239104343,0.9130434782608695,BLOCK,"The receiver is a person, not a merchant.",The payer first used this device 2 minutes ago.,"The payment amount is Rs 2,452."
+T0072138,0.9792556215726207,0.9130434782608695,BLOCK,"The payment amount is Rs 11,382.","The receiver is a person, not a merchant.","The receiver got Rs 2,552 in the previous 24 hours."
+T0072139,0.9818623918296431,1.0,BLOCK,"The payment amount is Rs 100,000.","The receiver got Rs 13,933 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0072140,0.968039433082512,0.9130434782608695,BLOCK,"The payment amount is Rs 17,264.",The payer first used this device 5 minutes ago.,"The receiver is a person, not a merchant."
+T0072152,0.6098633000051914,0.1891891891891892,REVIEW,The payer's previous attempt was 163 seconds earlier.,"The receiver got Rs 1,205 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0072164,0.6602116172047086,0.1891891891891892,REVIEW,The receiver's account is 142 days old.,"The payment amount is Rs 7,156.","The receiver is a person, not a merchant."
+T0072206,0.8807410609349438,0.660377358490566,REVIEW,"The payment amount is Rs 13,124.",The receiver has 10 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0072230,0.5388509108152234,0.1891891891891892,REVIEW,The receiver has 11 earlier successful receipts.,"The receiver is a person, not a merchant.",The payment type is P2P.
+T0072259,0.5802611153134131,0.1891891891891892,REVIEW,"The payment amount is Rs 4,787.","The receiver is a person, not a merchant.",The receiver has 7 earlier successful receipts.
+T0072293,0.5481484658532592,0.1891891891891892,REVIEW,The receiver's account is 25 days old.,"The payment amount is Rs 1,000.",The receiver has 8 earlier successful receipts.
+T0072351,0.663061206024893,0.1891891891891892,REVIEW,"The payment amount is Rs 7,712.",The receiver has 12 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0072413,0.9050520856685079,0.660377358490566,REVIEW,The receiver's account is 25 days old.,"The payment amount is Rs 1,000.","The receiver got Rs 1,000 in the previous 24 hours."
+T0072541,0.9336241993088975,0.7727272727272727,REVIEW,"The payment amount is Rs 3,571.","The receiver is a person, not a merchant.","The payer received Rs 3,841 in the previous hour."
+T0072623,0.9694332249955586,0.9130434782608695,BLOCK,"The payment amount is Rs 7,697.","The receiver is a person, not a merchant.",This device is new for this payer.
+T0072624,0.9874393364529694,1.0,BLOCK,"The payment amount is Rs 8,848.","The receiver is a person, not a merchant.",The payer first used this device 1 minute ago.
+T0072625,0.990422537918134,1.0,BLOCK,The payer first used this device 2 minutes ago.,"The receiver is a person, not a merchant.","The receiver got Rs 3,841 in the previous 24 hours."
+T0072628,0.9881327716356456,1.0,BLOCK,The payer first used this device 4 minutes ago.,"The payment amount is Rs 19,047.","The receiver is a person, not a merchant."
+T0072633,0.9387440495370849,0.7727272727272727,REVIEW,"The receiver got Rs 19,047 in the previous 24 hours.","The receiver is a person, not a merchant.",The payer's previous attempt was 387 seconds earlier.
+T0072642,0.7150483393750344,0.3448275862068966,REVIEW,"The payer received Rs 20,590 in the previous hour.","The receiver is a person, not a merchant.",The amount is 0.1 times the money the payer received in the previous 24 hours.
+T0072737,0.6036315899114344,0.1891891891891892,REVIEW,"The payment amount is Rs 8,050.","The receiver is a person, not a merchant.",The payer first used this device 16544 minutes ago.
+T0072751,0.9537368489956793,0.84,REVIEW,The receiver's account is 20 days old.,"The payment amount is Rs 2,795.",The receiver is a shopping merchant.
+T0072769,0.9158016064344132,0.660377358490566,REVIEW,"The payment amount is Rs 7,410.","The receiver is a person, not a merchant.",The amount is 0.9 times the money the payer received in the previous 24 hours.
+T0072859,0.9796414431515984,0.9130434782608695,BLOCK,"The receiver is a person, not a merchant.","The payment amount is Rs 3,738.",The receiver's account is 123 days old.
+T0072861,0.9893315119758208,1.0,BLOCK,"The payment amount is Rs 6,658.","The receiver is a person, not a merchant.",The payer first used this device 1 minute ago.
+T0072862,0.9885505435820711,1.0,BLOCK,"The receiver is a person, not a merchant.","The payment amount is Rs 4,543.",The payer first used this device 3 minutes ago.
+T0072864,0.9771806056586407,0.9130434782608695,BLOCK,"The receiver is a person, not a merchant.",The payer first used this device 4 minutes ago.,The receiver has 9 earlier successful receipts.
+T0072869,0.9738876414393245,0.9130434782608695,BLOCK,"The payment amount is Rs 9,999.","The receiver is a person, not a merchant.",The receiver has 10 earlier successful receipts.
+T0072875,0.9848303388758569,1.0,BLOCK,"The payment amount is Rs 4,999.","The receiver got Rs 10,099 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0072877,0.9593907016505471,0.84,BLOCK,"The payment amount is Rs 3,305.",The payer first used this device 26 minutes ago.,"The receiver is a person, not a merchant."
+T0072881,0.9535944163254133,0.84,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 3,067.",The amount is 0.9 times the money the payer received in the previous 24 hours.
+T0072923,0.5959531478196607,0.1891891891891892,REVIEW,The receiver has 9 earlier successful receipts.,"The receiver is a person, not a merchant.",The payment type is P2P.
+T0072966,0.5489489748479377,0.1891891891891892,REVIEW,"The payment amount is Rs 6,923.",The receiver has 12 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0073342,0.7989096436208798,0.4375,REVIEW,"The payment amount is Rs 18,093.",The receiver's account is 168 days old.,"The receiver is a person, not a merchant."
+T0073346,0.8915950859732081,0.660377358490566,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 16,429.",The amount is 0.9 times the money the payer received in the previous 24 hours.
+T0073347,0.5571552261224276,0.1891891891891892,REVIEW,"The payment amount is Rs 2,242.","The receiver is a person, not a merchant.",The receiver has 7 earlier successful receipts.
+T0073398,0.5829643486255955,0.1891891891891892,REVIEW,The receiver's account is 146 days old.,"The receiver is a person, not a merchant.","The payment amount is Rs 1,585."
+T0073410,0.8030923957934126,0.4375,REVIEW,"The payment amount is Rs 6,500.","The receiver is a person, not a merchant.",The receiver's account is 96 days old.
+T0073434,0.9498434191670708,0.7727272727272727,REVIEW,"The payment amount is Rs 5,729.",The amount is 0.9 times the money the payer received in the previous 24 hours.,"The receiver is a person, not a merchant."
+T0073499,0.6884910903170759,0.3448275862068966,REVIEW,"The payment amount is Rs 10,762.",The receiver has 12 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0073539,0.9105163969519731,0.660377358490566,REVIEW,The receiver's account is 21 days old.,"The payment amount is Rs 2,609.",The payer first used this device 189942 minutes ago.
+T0073552,0.5470584141133971,0.1891891891891892,REVIEW,The receiver has 8 earlier successful receipts.,"The receiver is a person, not a merchant.","The payment amount is Rs 1,426."
+T0073603,0.9613488770322495,0.84,BLOCK,The receiver's account is 21 days old.,"The receiver got Rs 2,609 in the previous 24 hours.","The payment amount is Rs 1,500."
+T0073679,0.7509167759503375,0.3448275862068966,REVIEW,"The payment amount is Rs 27,500.",The receiver has 8 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0073778,0.5383940873874582,0.1891891891891892,REVIEW,"The payment amount is Rs 3,500.","The receiver is a person, not a merchant.",The payment type is P2P.
+T0073780,0.6167637896230241,0.1891891891891892,REVIEW,"The payment amount is Rs 4,900.",The receiver has 14 earlier successful receipts.,The payment type is P2P.
+T0073783,0.9314305281608164,0.7727272727272727,REVIEW,This device is new for this payer.,The payment amount is Rs 1.,"The receiver is a person, not a merchant."
+T0073784,0.979576560828312,0.9130434782608695,BLOCK,The payer first used this device 7 minutes ago.,"The payment amount is Rs 1,345.","The receiver is a person, not a merchant."
+T0073785,0.9596776125837163,0.84,BLOCK,"The payment amount is Rs 3,508.","The receiver is a person, not a merchant.",The payer first used this device 14 minutes ago.
+T0073786,0.9305392025387302,0.7727272727272727,REVIEW,"The receiver got Rs 3,508 in the previous 24 hours.","The receiver is a person, not a merchant.",The payer's previous attempt was 142 seconds earlier.
+T0073787,0.9301639634853055,0.7727272727272727,REVIEW,"The payer received Rs 1,345 in the previous hour.","The receiver is a person, not a merchant.",The amount is 0.9 times the money the payer received in the previous 24 hours.
+T0073788,0.9123758878239603,0.660377358490566,REVIEW,"The payment amount is Rs 3,468.","The receiver is a person, not a merchant.","The payer received Rs 4,359 in the previous hour."
+T0073790,0.8083194452077181,0.4375,REVIEW,"The receiver is a person, not a merchant.","The payer received Rs 4,359 in the previous hour.",The receiver's account is 122 days old.
+T0073877,0.8536043969928355,0.660377358490566,REVIEW,"The payment amount is Rs 3,700.",The receiver has 10 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0073935,0.7001779655570083,0.3448275862068966,REVIEW,The receiver's account is 146 days old.,"The receiver is a person, not a merchant.","The payment amount is Rs 2,317."
+T0073940,0.9640436769824778,0.84,BLOCK,"The receiver got Rs 2,317 in the previous 24 hours.",The payer's previous attempt was 405 seconds earlier.,"The payment amount is Rs 2,391."
+T0073944,0.8357176852853276,0.4375,REVIEW,"The receiver is a person, not a merchant.","The payer received Rs 4,708 in the previous hour.","The payment amount is Rs 2,103."
+T0074060,0.8011131390805416,0.4375,REVIEW,"The receiver is a person, not a merchant.",The payer received Rs 263 in the previous hour.,The amount is 0.9 times the money the payer received in the previous 24 hours.
+T0074066,0.8858405861051116,0.660377358490566,REVIEW,"The receiver is a person, not a merchant.",The payer received Rs 705 in the previous hour.,The receiver's account is 141 days old.
+T0074406,0.7441935628479617,0.3448275862068966,REVIEW,"The payment amount is Rs 9,594.",The receiver has 10 earlier successful receipts.,The payment type is P2P.
+T0074428,0.9085706433447206,0.660377358490566,REVIEW,The receiver's account is 147 days old.,"The receiver is a person, not a merchant.","The receiver got Rs 4,708 in the previous 24 hours."
+T0074434,0.957484779354321,0.84,BLOCK,"The receiver got Rs 5,221 in the previous 24 hours.","The receiver is a person, not a merchant.",The payer's previous attempt was 573 seconds earlier.
+T0074438,0.6264072959031082,0.1891891891891892,REVIEW,"The payer received Rs 1,213 in the previous hour.","The receiver is a person, not a merchant.",The amount is 0.1 times the money the payer received in the previous 24 hours.
+T0074456,0.7642010946425334,0.4375,REVIEW,"The payment amount is Rs 11,000.",The receiver has 8 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0074494,0.6658614624212675,0.1891891891891892,REVIEW,"The payment amount is Rs 9,685.",The receiver has 10 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0074501,0.7353072066621817,0.3448275862068966,REVIEW,The receiver has 11 earlier successful receipts.,"The payment amount is Rs 2,809.","The receiver is a person, not a merchant."
+T0074503,0.9471129369335585,0.7727272727272727,REVIEW,"The payment amount is Rs 5,500.","The receiver got Rs 2,809 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0074505,0.9784355139353786,0.9130434782608695,BLOCK,"The payment amount is Rs 10,805.","The receiver got Rs 8,309 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0074507,0.5482252033374465,0.1891891891891892,REVIEW,"The payment amount is Rs 42,500.",The receiver has 8 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0074700,0.5439809989114884,0.1891891891891892,REVIEW,The receiver's account is 23 days old.,"The payment amount is Rs 1,500.",The receiver has 11 earlier successful receipts.
+T0074738,0.7198762287365404,0.3448275862068966,REVIEW,The receiver's account is 29 days old.,"The payment amount is Rs 1,000.","The receiver got Rs 1,000 in the previous 24 hours."
+T0074763,0.95333061463103,0.84,REVIEW,The receiver's account is 23 days old.,"The payment amount is Rs 2,497.","The receiver got Rs 1,500 in the previous 24 hours."
+T0074791,0.7642308810170648,0.4375,REVIEW,"The receiver is a person, not a merchant.","The payer received Rs 1,400 in the previous hour.",The receiver's account is 127 days old.
+T0074796,0.9116881432946792,0.660377358490566,REVIEW,"The payment amount is Rs 9,040.",The receiver has 10 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0074800,0.9225034954849549,0.7727272727272727,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 8,469.",The amount is 0.9 times the money the payer received in the previous 24 hours.
+T0074810,0.9596772702195537,0.84,BLOCK,The receiver's account is 23 days old.,"The receiver got Rs 3,997 in the previous 24 hours.","The payment amount is Rs 1,500."
+T0075039,0.851592269058445,0.660377358490566,REVIEW,"The payment amount is Rs 6,500.",The receiver has 11 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0075042,0.607254224152158,0.1891891891891892,REVIEW,"The payment amount is Rs 20,472.","The receiver is a person, not a merchant.",The payment type is P2P.
+T0075103,0.9377663583503504,0.7727272727272727,REVIEW,The receiver's account is 30 days old.,"The receiver got Rs 2,000 in the previous 24 hours.",The payment amount is Rs 999.
+T0075132,0.9436968906559143,0.7727272727272727,REVIEW,"The receiver got Rs 3,100 in the previous 24 hours.","The payment amount is Rs 2,900.",The payer's previous attempt was 243 seconds earlier.
+T0075133,0.9797653317215208,0.9130434782608695,BLOCK,"The receiver got Rs 6,000 in the previous 24 hours.","The payment amount is Rs 4,932.",The payer's previous attempt was 147 seconds earlier.
+T0075137,0.9797290305623244,0.9130434782608695,BLOCK,"The receiver got Rs 10,932 in the previous 24 hours.","The payment amount is Rs 6,000.","The receiver is a person, not a merchant."
+T0075158,0.6363962540292256,0.1891891891891892,REVIEW,"The payer received Rs 1,534 in the previous hour.","The receiver is a person, not a merchant.",The payment type is P2P.
+T0075298,0.5765462539916677,0.1891891891891892,REVIEW,"The receiver is a person, not a merchant.",The payer received Rs 352 in the previous hour.,The amount is 0.2 times the money the payer received in the previous 24 hours.
+T0075386,0.6234461180731357,0.1891891891891892,REVIEW,The receiver has 16 earlier successful receipts.,"The payment amount is Rs 6,057.","The receiver is a person, not a merchant."
+T0075490,0.5805732376198869,0.1891891891891892,REVIEW,The receiver's account is 149 days old.,"The receiver is a person, not a merchant.","The payment amount is Rs 1,124."
+T0075705,0.5759244511286407,0.1891891891891892,REVIEW,The receiver has 15 earlier successful receipts.,"The payment amount is Rs 16,000.","The receiver is a person, not a merchant."
+T0075756,0.8819108519679588,0.660377358490566,REVIEW,The receiver has 9 earlier successful receipts.,"The payment amount is Rs 5,450.","The receiver is a person, not a merchant."
+T0075758,0.9497333381781177,0.7727272727272727,REVIEW,"The payment amount is Rs 8,500.","The receiver got Rs 5,450 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0075760,0.9796278103698363,0.9130434782608695,BLOCK,"The receiver got Rs 13,950 in the previous 24 hours.","The payment amount is Rs 13,362.","The receiver is a person, not a merchant."
+T0075763,0.9573533848999275,0.84,BLOCK,"The receiver got Rs 27,312 in the previous 24 hours.","The payment amount is Rs 18,358.","The receiver is a person, not a merchant."
+T0075764,0.9289533603268194,0.7727272727272727,REVIEW,"The receiver got Rs 45,670 in the previous 24 hours.","The payment amount is Rs 15,027.",The payer's previous attempt was 68 seconds earlier.
+T0075766,0.9336215373796316,0.7727272727272727,REVIEW,"The payment amount is Rs 18,500.","The receiver is a person, not a merchant.",The receiver has 12 earlier successful receipts.
+T0075767,0.6613278296676339,0.1891891891891892,REVIEW,"The payment amount is Rs 2,314.",The receiver has 9 earlier successful receipts.,The payment type is P2P.
+T0075771,0.8324630026093063,0.4375,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 14,180.","The payer received Rs 60,697 in the previous hour."
+T0075773,0.9817803369321363,1.0,BLOCK,"The receiver got Rs 18,500 in the previous 24 hours.","The payment amount is Rs 100,000.","The receiver is a person, not a merchant."
+T0075777,0.961858858886424,0.84,BLOCK,"The payment amount is Rs 7,615.","The receiver is a person, not a merchant.","The payer received Rs 60,697 in the previous hour."
+T0075779,0.9571401979751352,0.84,BLOCK,"The payment amount is Rs 16,034.","The receiver is a person, not a merchant.","The payer received Rs 60,697 in the previous hour."
+T0075790,0.9099546019619944,0.660377358490566,REVIEW,"The payment amount is Rs 4,981.","The receiver is a person, not a merchant.","The payer received Rs 60,697 in the previous hour."
+T0075863,0.7679219397291376,0.4375,REVIEW,"The payment amount is Rs 12,500.",The receiver has 11 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0075984,0.6287246803939788,0.1891891891891892,REVIEW,"The payment amount is Rs 17,863.",The receiver has 13 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0076067,0.9070505460180328,0.660377358490566,REVIEW,"The payment amount is Rs 6,995.",The receiver has 15 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0076079,0.6916702063031502,0.3448275862068966,REVIEW,"The payment amount is Rs 10,378.",The receiver has 10 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0076080,0.902505795534497,0.660377358490566,REVIEW,The amount is 0.9 times the money the payer received in the previous 24 hours.,"The receiver is a person, not a merchant.","The payer received Rs 6,995 in the previous hour."
+T0076204,0.6097104254924314,0.1891891891891892,REVIEW,"The payment amount is Rs 23,500.",The receiver has 16 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0076329,0.9466797460663308,0.7727272727272727,REVIEW,This device is new for this payer.,"The receiver is a person, not a merchant.","The receiver got Rs 6,514 in the previous 24 hours."
+T0076333,0.9886333135571188,1.0,BLOCK,The payer's previous attempt was 237 seconds earlier.,"The payment amount is Rs 4,999.","The receiver got Rs 6,516 in the previous 24 hours."
+T0076338,0.9889575512471988,1.0,BLOCK,"The payment amount is Rs 28,309.",The payer's previous attempt was 369 seconds earlier.,"The receiver got Rs 11,515 in the previous 24 hours."
+T0076344,0.9833318712444612,1.0,BLOCK,"The receiver got Rs 39,825 in the previous 24 hours.","The payment amount is Rs 3,290.",The payer's previous attempt was 519 seconds earlier.
+T0076401,0.5656390105923716,0.1891891891891892,REVIEW,The receiver has 10 earlier successful receipts.,"The receiver is a person, not a merchant.",The payment type is P2P.
+T0076414,0.8905061571181102,0.660377358490566,REVIEW,"The payment amount is Rs 11,000.",The receiver has 13 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0076485,0.5764456564497388,0.1891891891891892,REVIEW,The receiver has 20 earlier successful receipts.,"The payment amount is Rs 3,106.","The receiver is a person, not a merchant."
+T0076527,0.6270817673881318,0.1891891891891892,REVIEW,"The payment amount is Rs 3,086.",The receiver has 11 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0076620,0.78413137629418,0.4375,REVIEW,"The payment amount is Rs 2,100.",This device is new for this payer.,"The receiver is a person, not a merchant."
+T0076627,0.8410151587852845,0.5154958772378909,REVIEW,"The payment amount is Rs 4,999.",This device is new for this payer.,"The receiver is a person, not a merchant."
+T0076630,0.9865430252780784,1.0,BLOCK,"The payment amount is Rs 18,307.",The payer first used this device 8 minutes ago.,"The receiver is a person, not a merchant."
+T0076680,0.6243118136648058,0.1891891891891892,REVIEW,"The receiver got Rs 18,307 in the previous 24 hours.","The receiver is a person, not a merchant.",The payment type is P2P.
+T0076709,0.7625126394114385,0.4375,REVIEW,"The payment amount is Rs 5,527.",The receiver has 10 earlier successful receipts.,The payment type is P2P.
+T0076984,0.6087968622552306,0.1891891891891892,REVIEW,"The receiver got Rs 12,329 in the previous 24 hours.",The payer's previous attempt was 84 seconds earlier.,"The receiver is a person, not a merchant."
+T0077038,0.6698279853192903,0.1891891891891892,REVIEW,"The payment amount is Rs 13,744.",The receiver has 9 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0077093,0.8800934518926452,0.660377358490566,REVIEW,"The payment amount is Rs 4,700.",The receiver has 10 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0077220,0.6644117543786163,0.1891891891891892,REVIEW,The receiver's account is 3 days old.,The payment amount is Rs 999.,The payer first used this device 202741 minutes ago.
+T0077375,0.7180248844844211,0.3448275862068966,REVIEW,"The payment amount is Rs 3,249.",The receiver's account is 152 days old.,"The receiver is a person, not a merchant."
+T0077395,0.8371297593781272,0.4375,REVIEW,"The payment amount is Rs 29,500.",The receiver has 10 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0077499,0.9768256481207397,0.9130434782608695,BLOCK,"The payment amount is Rs 18,500.",The receiver has 16 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0077514,0.7070165487083263,0.3448275862068966,REVIEW,The receiver has 9 earlier successful receipts.,"The payment amount is Rs 2,400.","The receiver is a person, not a merchant."
+T0077641,0.9778313580200798,0.9130434782608695,BLOCK,"The receiver is a person, not a merchant.","The payment amount is Rs 4,117.",The receiver has 10 earlier successful receipts.
+T0077642,0.9852281497445209,1.0,BLOCK,"The payment amount is Rs 3,045.","The receiver is a person, not a merchant.",The payer first used this device 1 minute ago.
+T0077643,0.9802885718165207,1.0,BLOCK,"The receiver is a person, not a merchant.",The payer first used this device 2 minutes ago.,The receiver has 10 earlier successful receipts.
+T0077644,0.9827270541486813,1.0,BLOCK,"The payment amount is Rs 10,105.","The receiver is a person, not a merchant.",The payer's previous attempt was 402 seconds earlier.
+T0077645,0.9557450311507016,0.84,BLOCK,"The payment amount is Rs 2,311.",The payer first used this device 13 minutes ago.,"The receiver is a person, not a merchant."
+T0077647,0.9898356489563099,1.0,BLOCK,"The payment amount is Rs 100,000.",The payer's previous attempt was 1124 seconds earlier.,"The receiver got Rs 2,311 in the previous 24 hours."
+T0077648,0.8398079859645111,0.4669280337352622,REVIEW,"The payment amount is Rs 4,999.",The payer first used this device 35 minutes ago.,"The receiver is a person, not a merchant."
+T0077708,0.5947568417776368,0.1891891891891892,REVIEW,"The payment amount is Rs 11,500.",The receiver has 10 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0077736,0.6965827752254079,0.3448275862068966,REVIEW,"The payment amount is Rs 14,500.","The receiver is a person, not a merchant.",The receiver's account is 221 days old.
+T0077737,0.9507804462791454,0.7967780621200411,REVIEW,The receiver's account is 4 days old.,The payment amount is Rs 999.,The receiver got Rs 999 in the previous 24 hours.
+T0077747,0.864071619821981,0.660377358490566,REVIEW,"The payment amount is Rs 13,660.","The receiver is a person, not a merchant.","The payer received Rs 14,500 in the previous hour."
+T0077803,0.7490646941244591,0.3448275862068966,REVIEW,"The payment amount is Rs 17,097.",The receiver has 10 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0077848,0.7182852430281792,0.3448275862068966,REVIEW,"The payment amount is Rs 3,186.",The receiver has 9 earlier successful receipts.,The payment type is P2P.
+T0077913,0.6567329277670566,0.1891891891891892,REVIEW,"The payment amount is Rs 8,372.","The receiver is a person, not a merchant.",The receiver has 8 earlier successful receipts.
+T0077943,0.5876525494276069,0.1891891891891892,REVIEW,"The payment amount is Rs 8,248.","The receiver is a person, not a merchant.",The payer's previous attempt was 133 seconds earlier.
+T0077979,0.5547133092759804,0.1891891891891892,REVIEW,The receiver's account is 35 days old.,"The payment amount is Rs 1,800.",The receiver has 14 earlier successful receipts.
+T0078154,0.8687394812948721,0.660377358490566,REVIEW,The receiver's account is 35 days old.,"The payment amount is Rs 1,000.","The receiver got Rs 1,800 in the previous 24 hours."
+T0078269,0.6737666658839642,0.1891891891891892,REVIEW,"The payment amount is Rs 2,254.",The receiver has 15 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0078330,0.7599001573549865,0.4375,REVIEW,"The payment amount is Rs 17,973.",The receiver has 8 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0078341,0.9760719577034644,0.9130434782608695,BLOCK,"The receiver got Rs 21,975 in the previous 24 hours.",The payer's previous attempt was 314 seconds earlier.,"The payment amount is Rs 5,000."
+T0078351,0.9858348486923596,1.0,BLOCK,"The receiver got Rs 26,975 in the previous 24 hours.",The payer's previous attempt was 493 seconds earlier.,"The payment amount is Rs 31,108."
+T0078388,0.5686714523389096,0.1891891891891892,REVIEW,"The payment amount is Rs 3,100.",The receiver has 13 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0078503,0.9633680931742317,0.84,BLOCK,The receiver's account is 36 days old.,"The payment amount is Rs 2,100.","The receiver got Rs 2,800 in the previous 24 hours."
+T0078516,0.8457059408238865,0.660377358490566,REVIEW,"The payment amount is Rs 7,740.","The receiver is a person, not a merchant.",The receiver's account is 154 days old.
+T0078520,0.9807109226155435,1.0,BLOCK,"The payment amount is Rs 10,540.","The receiver got Rs 7,740 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0078542,0.7911818454626054,0.4375,REVIEW,"The payment amount is Rs 7,015.","The receiver is a person, not a merchant.","The payer received Rs 18,280 in the previous hour."
+T0078549,0.8910748603932542,0.660377358490566,REVIEW,"The payment amount is Rs 10,117.","The receiver is a person, not a merchant.","The payer received Rs 18,280 in the previous hour."
+T0078557,0.9451646831368979,0.7727272727272727,REVIEW,The receiver's account is 36 days old.,"The receiver got Rs 4,900 in the previous 24 hours.","The payment amount is Rs 1,000."
+T0078568,0.9283464427885005,0.7727272727272727,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 3,360.","The payer received Rs 3,400 in the previous hour."
+T0078667,0.9435433156893547,0.7727272727272727,REVIEW,The receiver's account is 5 days old.,"The payment amount is Rs 2,500.",The payer first used this device 206356 minutes ago.
+T0078686,0.678777141926704,0.1891891891891892,REVIEW,"The payment amount is Rs 4,864.","The receiver is a person, not a merchant.",The receiver has 9 earlier successful receipts.
+T0078715,0.8594362304692488,0.660377358490566,REVIEW,"The payment amount is Rs 2,600.","The receiver got Rs 3,100 in the previous 24 hours.",The receiver has 14 earlier successful receipts.
+T0078821,0.9820522589982227,1.0,BLOCK,"The payment amount is Rs 3,859.",This device is new for this payer.,The receiver has 8 earlier successful receipts.
+T0078822,0.9872033258963231,1.0,BLOCK,"The payment amount is Rs 3,407.",The payer first used this device 0 minutes ago.,"The receiver is a person, not a merchant."
+T0078823,0.9873066873055785,1.0,BLOCK,The payer first used this device 1 minute ago.,"The payment amount is Rs 4,612.","The receiver is a person, not a merchant."
+T0078824,0.945350513444002,0.7727272727272727,REVIEW,"The payment amount is Rs 1,999.",The payer first used this device 2 minutes ago.,"The receiver is a person, not a merchant."
+T0078826,0.985845288825053,1.0,BLOCK,"The payment amount is Rs 4,999.","The receiver is a person, not a merchant.",The receiver has 11 earlier successful receipts.
+T0078840,0.6081653718372227,0.1891891891891892,REVIEW,The receiver's account is 131 days old.,The receiver has 13 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0078912,0.7022689911435185,0.3448275862068966,REVIEW,"The payment amount is Rs 4,300.",The receiver has 8 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0079013,0.9267702823281303,0.7727272727272727,REVIEW,"The payment amount is Rs 5,500.","The receiver is a person, not a merchant.",The receiver's account is 141 days old.
+T0079018,0.9821954094414748,1.0,BLOCK,"The payment amount is Rs 5,916.","The receiver got Rs 5,500 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0079105,0.6997219354155986,0.3448275862068966,REVIEW,"The payment amount is Rs 3,387.","The receiver is a person, not a merchant.","The receiver got Rs 1,089 in the previous 24 hours."
+T0079112,0.8136389218016821,0.4375,REVIEW,The receiver's account is 149 days old.,"The receiver is a person, not a merchant.",The payer's previous attempt was 77 seconds earlier.
+T0079115,0.9752777391292687,0.9130434782608695,BLOCK,"The receiver is a person, not a merchant.",The receiver's account is 149 days old.,"The receiver got Rs 1,700 in the previous 24 hours."
+T0079120,0.9763196574935213,0.9130434782608695,BLOCK,"The receiver got Rs 2,933 in the previous 24 hours.","The receiver is a person, not a merchant.",The receiver's account is 149 days old.
+T0079121,0.9737642849480267,0.9130434782608695,BLOCK,"The receiver got Rs 4,476 in the previous 24 hours.","The payment amount is Rs 2,285.","The receiver is a person, not a merchant."
+T0079151,0.5612123005054455,0.1891891891891892,REVIEW,The receiver has 19 earlier successful receipts.,"The payment amount is Rs 3,457.","The receiver is a person, not a merchant."
+T0079357,0.6477660053791631,0.1891891891891892,REVIEW,"The payment amount is Rs 15,000.",The receiver has 8 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0079359,0.9400739317337722,0.7727272727272727,REVIEW,"The receiver got Rs 15,000 in the previous 24 hours.","The payment amount is Rs 23,665.",The payer's previous attempt was 119 seconds earlier.
+T0079382,0.8288079483052314,0.4375,REVIEW,"The payment amount is Rs 7,137.",The receiver has 9 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0079608,0.9041142501941217,0.660377358490566,REVIEW,The payer's previous attempt was 332 seconds earlier.,"The payment amount is Rs 2,900.",The receiver's account is 139 days old.
+T0079611,0.9692497585349081,0.9130434782608695,BLOCK,"The receiver got Rs 4,786 in the previous 24 hours.","The payment amount is Rs 4,600.",The payer's previous attempt was 144 seconds earlier.
+T0079612,0.7037645070437324,0.3448275862068966,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 2,525.","The payer received Rs 9,386 in the previous hour."
+T0079613,0.9704379283260347,0.9130434782608695,BLOCK,"The receiver got Rs 9,386 in the previous 24 hours.","The payment amount is Rs 5,134.","The receiver is a person, not a merchant."
+T0079635,0.9343353368991646,0.7727272727272727,REVIEW,"The payment amount is Rs 4,048.","The payer received Rs 14,520 in the previous hour.","The receiver is a person, not a merchant."
+T0079650,0.9007287302398921,0.660377358490566,REVIEW,"The payment amount is Rs 8,103.",This device is new for this payer.,"The receiver is a person, not a merchant."
+T0079651,0.9823047867947705,1.0,BLOCK,The payer first used this device 1 minute ago.,The payment amount is Rs 2.,"The receiver is a person, not a merchant."
+T0079652,0.9889520827000597,1.0,BLOCK,The payer first used this device 3 minutes ago.,"The payment amount is Rs 14,040.",The payer's previous attempt was 110 seconds earlier.
+T0079702,0.9426177931830436,0.7727272727272727,REVIEW,"The payment amount is Rs 12,170.","The receiver is a person, not a merchant.",The receiver's account is 87 days old.
+T0079747,0.9760108126601442,0.9130434782608695,BLOCK,"The receiver got Rs 5,273 in the previous 24 hours.",The payer's previous attempt was 598 seconds earlier.,"The payment amount is Rs 8,819."
+T0079850,0.5789485261029634,0.1891891891891892,REVIEW,The receiver has 10 earlier successful receipts.,"The receiver is a person, not a merchant.",The payment type is P2P.
+T0079911,0.5880812934526555,0.1891891891891892,REVIEW,"The receiver is a person, not a merchant.",The receiver's account is 137 days old.,The receiver has 9 earlier successful receipts.
+T0079915,0.7026104716598365,0.3448275862068966,REVIEW,The receiver's account is 39 days old.,"The payment amount is Rs 1,000.","The receiver got Rs 1,000 in the previous 24 hours."
+T0079922,0.9288389741920522,0.7727272727272727,REVIEW,"The payment amount is Rs 3,572.",The amount is 0.9 times the money the payer received in the previous 24 hours.,"The receiver is a person, not a merchant."
+T0080012,0.8653080712829946,0.660377358490566,REVIEW,The receiver's account is 8 days old.,"The payment amount is Rs 1,789.",The payer first used this device 209665 minutes ago.
+T0080136,0.5373604906096303,0.1891891891891892,REVIEW,"The payment amount is Rs 3,694.",The amount is 0.3 times the money the payer received in the previous 24 hours.,"The receiver is a person, not a merchant."
+T0080271,0.5473913413475379,0.1891891891891892,REVIEW,"The payment amount is Rs 2,400.","The receiver is a person, not a merchant.",The receiver has 7 earlier successful receipts.
+T0080291,0.7550433581802131,0.4375,REVIEW,The receiver's account is 136 days old.,"The receiver is a person, not a merchant.","The payment amount is Rs 6,000."
+T0080318,0.9758040393553635,0.9130434782608695,BLOCK,"The payment amount is Rs 14,056.","The receiver got Rs 6,000 in the previous 24 hours.",The payer's previous attempt was 1813 seconds earlier.
+T0080327,0.9568675429986885,0.84,BLOCK,The receiver's account is 31 days old.,"The payment amount is Rs 3,000.",The receiver is a entertainment merchant.
+T0080332,0.7125006750841251,0.3448275862068966,REVIEW,"The payer received Rs 1,628 in the previous hour.","The receiver is a person, not a merchant.",The amount is 0.4 times the money the payer received in the previous 24 hours.
+T0080334,0.7746639419804793,0.4375,REVIEW,The receiver's account is 39 days old.,"The receiver got Rs 1,999 in the previous 24 hours.",The payment amount is Rs 999.
+T0080338,0.9657750885157362,0.9130434782608695,BLOCK,"The receiver got Rs 2,000 in the previous 24 hours.","The payment amount is Rs 3,600.",The payer's previous attempt was 388 seconds earlier.
+T0080342,0.9794529553243899,0.9130434782608695,BLOCK,"The receiver got Rs 5,600 in the previous 24 hours.",The payer's previous attempt was 151 seconds earlier.,"The payment amount is Rs 6,256."
+T0080351,0.853630597967779,0.660377358490566,REVIEW,"The payment amount is Rs 3,117.","The receiver is a person, not a merchant.","The payer received Rs 11,856 in the previous hour."
+T0080353,0.6071744466521237,0.1891891891891892,REVIEW,"The payment amount is Rs 10,741.",The receiver has 12 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0080358,0.5733498244039217,0.1891891891891892,REVIEW,"The payer received Rs 1,628 in the previous hour.","The receiver is a person, not a merchant.",The amount is 0.6 times the money the payer received in the previous 24 hours.
+T0080365,0.9402877461720882,0.7727272727272727,REVIEW,"The payment amount is Rs 5,900.","The receiver is a person, not a merchant.",The amount is 0.5 times the money the payer received in the previous 24 hours.
+T0080374,0.6612562815704079,0.1891891891891892,REVIEW,"The payment amount is Rs 7,866.",The receiver has 10 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0080380,0.7686990449134494,0.4375,REVIEW,"The receiver is a person, not a merchant.","The payer received Rs 11,856 in the previous hour.","The payment amount is Rs 1,785."
+T0080395,0.5761641368309245,0.1891891891891892,REVIEW,"The payment amount is Rs 9,500.","The receiver is a person, not a merchant.",The payment type is P2P.
+T0080430,0.744327184429695,0.3448275862068966,REVIEW,"The payment amount is Rs 5,906.","The receiver got Rs 3,639 in the previous 24 hours.",The payer's previous attempt was 413 seconds earlier.
+T0080433,0.8695147194994061,0.660377358490566,REVIEW,"The receiver got Rs 9,545 in the previous 24 hours.","The payment amount is Rs 9,783.","The receiver is a person, not a merchant."
+T0080434,0.847376544191615,0.660377358490566,REVIEW,"The receiver got Rs 19,328 in the previous 24 hours.","The payment amount is Rs 14,479.",The payer's previous attempt was 114 seconds earlier.
+T0080466,0.8770855449188955,0.660377358490566,REVIEW,The receiver's account is 39 days old.,"The receiver got Rs 2,998 in the previous 24 hours.","The payment amount is Rs 1,700."
+T0080654,0.8193630137648268,0.4375,REVIEW,"The payment amount is Rs 17,000.","The receiver is a person, not a merchant.",The receiver's account is 141 days old.
+T0080661,0.9073207287268351,0.660377358490566,REVIEW,"The receiver is a person, not a merchant.",The amount is 0.9 times the money the payer received in the previous 24 hours.,"The payment amount is Rs 15,315."
+T0080665,0.5458144471091636,0.1891891891891892,REVIEW,"The payment amount is Rs 2,837.","The receiver is a person, not a merchant.",The receiver has 6 earlier successful receipts.
+T0080688,0.9663976556769087,0.9130434782608695,BLOCK,"The receiver got Rs 5,933 in the previous 24 hours.","The payment amount is Rs 10,000.",The payer's previous attempt was 383 seconds earlier.
+T0080691,0.9744514434507278,0.9130434782608695,BLOCK,"The receiver got Rs 15,933 in the previous 24 hours.","The payment amount is Rs 12,559.",The payer's previous attempt was 372 seconds earlier.
+T0080694,0.9756914806819834,0.9130434782608695,BLOCK,"The receiver got Rs 28,492 in the previous 24 hours.","The payment amount is Rs 18,000.","The receiver is a person, not a merchant."
+T0080697,0.9657495445855538,0.9130434782608695,BLOCK,"The receiver got Rs 46,492 in the previous 24 hours.","The payment amount is Rs 25,628.","The receiver is a person, not a merchant."
+T0080711,0.9812946675737537,1.0,BLOCK,The receiver's account is 32 days old.,"The payment amount is Rs 3,000.","The receiver got Rs 3,000 in the previous 24 hours."
+T0080799,0.9635875615677248,0.84,BLOCK,"The payment amount is Rs 11,369.","The receiver got Rs 3,868 in the previous 24 hours.",The payer's previous attempt was 1662 seconds earlier.
+T0080801,0.9119283973043715,0.660377358490566,REVIEW,"The receiver is a person, not a merchant.","The receiver got Rs 12,156 in the previous 24 hours.","The payment amount is Rs 9,752."
+T0080897,0.7808265177924643,0.4375,REVIEW,"The payment amount is Rs 1,904.",The receiver has 17 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0081129,0.9851583900762436,1.0,BLOCK,The receiver's account is 33 days old.,"The payment amount is Rs 2,999.","The receiver got Rs 3,000 in the previous 24 hours."
+T0081335,0.8938947128553176,0.660377358490566,REVIEW,"The payment amount is Rs 9,500.",The receiver has 13 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0081362,0.9772614816464268,0.9130434782608695,BLOCK,"The payment amount is Rs 9,999.","The receiver is a person, not a merchant.",The receiver has 10 earlier successful receipts.
+T0081363,0.9868697646462229,1.0,BLOCK,"The payment amount is Rs 100,000.","The receiver is a person, not a merchant.","The receiver got Rs 9,999 in the previous 24 hours."
+T0081364,0.9875737698814375,1.0,BLOCK,"The payment amount is Rs 19,489.","The receiver is a person, not a merchant.","The receiver got Rs 9,999 in the previous 24 hours."
+T0081365,0.9904663886995844,1.0,BLOCK,"The receiver got Rs 29,488 in the previous 24 hours.","The receiver is a person, not a merchant.","The payment amount is Rs 5,879."
+T0081453,0.9288273964097244,0.7727272727272727,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 20,156.",The amount is 0.9 times the money the payer received in the previous 24 hours.
+T0081519,0.546851697036509,0.1891891891891892,REVIEW,"The payment amount is Rs 46,664.",The receiver's account is 138 days old.,"The receiver is a person, not a merchant."
+T0081624,0.9609318972137066,0.84,BLOCK,"The payment amount is Rs 3,431.",The payer's previous attempt was 515 seconds earlier.,"The receiver got Rs 2,000 in the previous 24 hours."
+T0081627,0.9754381622074495,0.9130434782608695,BLOCK,"The receiver got Rs 5,431 in the previous 24 hours.","The payment amount is Rs 6,734.",The payer's previous attempt was 132 seconds earlier.
+T0081726,0.6616932588058418,0.1891891891891892,REVIEW,"The payment amount is Rs 5,500.",The receiver has 7 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0081743,0.8431083819140902,0.5997119327905511,REVIEW,"The receiver is a person, not a merchant.",The receiver's account is 160 days old.,The receiver has 6 earlier successful receipts.
+T0081791,0.7699508893176039,0.4375,REVIEW,"The payment amount is Rs 8,945.",The receiver has 16 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0081827,0.8122196734733136,0.4375,REVIEW,"The payment amount is Rs 15,500.",The receiver's account is 143 days old.,"The receiver is a person, not a merchant."
+T0081829,0.977013620825096,0.9130434782608695,BLOCK,"The receiver got Rs 15,500 in the previous 24 hours.","The payment amount is Rs 35,000.","The receiver is a person, not a merchant."
+T0081834,0.9024724465874994,0.660377358490566,REVIEW,"The payment amount is Rs 34,294.","The receiver is a person, not a merchant.","The payer received Rs 50,500 in the previous hour."
+T0081854,0.8718395033096318,0.660377358490566,REVIEW,"The payment amount is Rs 13,298.","The receiver is a person, not a merchant.","The payer received Rs 50,500 in the previous hour."
+T0082003,0.6921285310375448,0.3448275862068966,REVIEW,The receiver's account is 11 days old.,The payment amount is Rs 999.,The payer first used this device 213795 minutes ago.
+T0082010,0.6729052411128503,0.1891891891891892,REVIEW,The receiver has 8 earlier successful receipts.,"The payment amount is Rs 2,124.","The receiver is a person, not a merchant."
+T0082229,0.8221610697771692,0.4375,REVIEW,"The payment amount is Rs 4,302.","The receiver is a person, not a merchant.",The amount is 1.0 times the money the payer received in the previous 24 hours.
+T0082235,0.9796753198030561,0.9130434782608695,BLOCK,"The payment amount is Rs 7,701.","The receiver got Rs 34,294 in the previous 24 hours.",The receiver has 12 earlier successful receipts.
+T0082236,0.9866144218823051,1.0,BLOCK,"The receiver got Rs 41,995 in the previous 24 hours.","The payment amount is Rs 4,999.",The payer's previous attempt was 120 seconds earlier.
+T0082237,0.9828744128649913,1.0,BLOCK,"The receiver got Rs 46,994 in the previous 24 hours.","The payment amount is Rs 17,977.","The receiver is a person, not a merchant."
+T0082246,0.7355841834191411,0.3448275862068966,REVIEW,"The payment amount is Rs 2,111.",The receiver has 12 earlier successful receipts.,The payment type is P2P.
+T0082360,0.9523182714548278,0.84,REVIEW,The receiver's account is 35 days old.,"The payment amount is Rs 2,999.",The receiver is a entertainment merchant.
+T0082435,0.6882487072171537,0.3184974304812258,REVIEW,"The payment amount is Rs 10,500.",The receiver's account is 165 days old.,"The receiver is a person, not a merchant."
+T0082507,0.9834992480276709,1.0,BLOCK,The receiver's account is 35 days old.,"The payment amount is Rs 3,000.","The receiver got Rs 2,999 in the previous 24 hours."
+T0082523,0.865654288025647,0.660377358490566,REVIEW,"The payment amount is Rs 3,900.",The receiver's account is 130 days old.,"The receiver is a person, not a merchant."
+T0082536,0.9394428380062981,0.7727272727272727,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 3,626.",The amount is 0.9 times the money the payer received in the previous 24 hours.
+T0082588,0.6485101846918566,0.1891891891891892,REVIEW,The receiver has 9 earlier successful receipts.,"The payment amount is Rs 2,250.","The receiver is a person, not a merchant."
+T0082724,0.5603652612576622,0.1891891891891892,REVIEW,"The payment amount is Rs 4,074.",The receiver has 11 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0082750,0.9656108881832824,0.9130434782608695,BLOCK,"The payment amount is Rs 14,081.","The receiver is a person, not a merchant.",This device is new for this payer.
+T0082755,0.9877800957196335,1.0,BLOCK,"The payment amount is Rs 4,999.",The payer's previous attempt was 514 seconds earlier.,"The receiver got Rs 14,081 in the previous 24 hours."
+T0082808,0.8646984771334066,0.660377358490566,REVIEW,The receiver has 8 earlier successful receipts.,"The receiver is a person, not a merchant.","The payment amount is Rs 1,325."
+T0082812,0.9711276392153843,0.9130434782608695,BLOCK,"The payment amount is Rs 1,475.",The receiver has 9 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0082919,0.9751285733698909,0.9130434782608695,BLOCK,The receiver's account is 36 days old.,"The receiver got Rs 3,000 in the previous 24 hours.","The payment amount is Rs 2,514."
+T0082944,0.5512964077238222,0.1891891891891892,REVIEW,"The payment amount is Rs 3,182.",The receiver has 7 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0083017,0.7258722370486373,0.3448275862068966,REVIEW,"The payment amount is Rs 3,439.","The receiver is a person, not a merchant.",The receiver has 8 earlier successful receipts.
+T0083240,0.7022329132581234,0.3448275862068966,REVIEW,"The receiver is a person, not a merchant.",The receiver has 8 earlier successful receipts.,"The payment amount is Rs 1,248."
+T0083278,0.6674799285895506,0.1891891891891892,REVIEW,"The receiver got Rs 1,981 in the previous 24 hours.",The payer's previous attempt was 722 seconds earlier.,"The receiver is a person, not a merchant."
+T0083332,0.8298014006135183,0.4375,REVIEW,The amount is 0.9 times the money the payer received in the previous 24 hours.,"The receiver is a person, not a merchant.","The payment amount is Rs 21,650."
+T0083413,0.6214091693033029,0.1891891891891892,REVIEW,"The receiver got Rs 2,591 in the previous 24 hours.","The payment amount is Rs 3,768.","The receiver is a person, not a merchant."
+T0083490,0.5740510872363148,0.1891891891891892,REVIEW,"The receiver got Rs 6,557 in the previous 24 hours.",The payer's previous attempt was 69 seconds earlier.,"The payment amount is Rs 1,400."
+T0083491,0.6045272795948284,0.1891891891891892,REVIEW,"The receiver got Rs 6,557 in the previous 24 hours.",The payer's previous attempt was 164 seconds earlier.,"The receiver is a person, not a merchant."
+T0083659,0.7709914098615039,0.4375,REVIEW,"The payment amount is Rs 5,660.","The receiver is a person, not a merchant.",The receiver has 8 earlier successful receipts.
+T0083661,0.6187755025987028,0.1891891891891892,REVIEW,"The payment amount is Rs 49,999.","The receiver is a person, not a merchant.",The receiver has 8 earlier successful receipts.
+T0083663,0.860687874516232,0.660377358490566,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 44,992.",The amount is 0.9 times the money the payer received in the previous 24 hours.
+T0083720,0.8294595637014758,0.4375,REVIEW,The receiver's account is 37 days old.,"The payment amount is Rs 3,000.",The receiver is a entertainment merchant.
+T0083738,0.9285387757319766,0.7727272727272727,REVIEW,The receiver's account is 37 days old.,"The payment amount is Rs 3,000.","The receiver got Rs 3,000 in the previous 24 hours."
+T0083761,0.5595583039360777,0.1891891891891892,REVIEW,"The payment amount is Rs 3,371.",The receiver has 9 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0083832,0.9032131913063942,0.660377358490566,REVIEW,"The receiver is a person, not a merchant.","The receiver got Rs 3,386 in the previous 24 hours.",The receiver's account is 142 days old.
+T0083842,0.9303341693136928,0.7727272727272727,REVIEW,The receiver's account is 37 days old.,"The receiver got Rs 6,000 in the previous 24 hours.","The payment amount is Rs 2,999."
+T0083923,0.9017420826344956,0.660377358490566,REVIEW,"The payment amount is Rs 12,000.",The receiver has 10 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0083944,0.5498268673158989,0.1891891891891892,REVIEW,"The payment amount is Rs 6,000.",The receiver has 16 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0083983,0.7175463727510191,0.3448275862068966,REVIEW,"The receiver got Rs 4,772 in the previous 24 hours.","The payment amount is Rs 6,765.","The receiver is a person, not a merchant."
+T0084090,0.8012521990288234,0.4375,REVIEW,"The payment amount is Rs 2,941.",The receiver has 12 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0084136,0.6916557097896148,0.3448275862068966,REVIEW,"The payment amount is Rs 37,814.",The receiver's account is 113 days old.,"The receiver is a person, not a merchant."
+T0084140,0.9702918916403293,0.9130434782608695,BLOCK,"The receiver got Rs 7,742 in the previous 24 hours.",The payer's previous attempt was 148 seconds earlier.,"The payment amount is Rs 7,422."
+T0084143,0.9209107525158133,0.7727272727272727,REVIEW,"The payment amount is Rs 7,493.","The receiver is a person, not a merchant.","The payer received Rs 15,164 in the previous hour."
+T0084146,0.9738105843238481,0.9130434782608695,BLOCK,"The receiver got Rs 15,164 in the previous 24 hours.",The payer's previous attempt was 367 seconds earlier.,"The payment amount is Rs 8,478."
+T0084149,0.9397795409193077,0.7727272727272727,REVIEW,"The payment amount is Rs 8,369.","The receiver is a person, not a merchant.","The payer received Rs 23,642 in the previous hour."
+T0084518,0.6618547577218272,0.1891891891891892,REVIEW,"The payment amount is Rs 5,447.",The receiver has 8 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0084593,0.7718093159993051,0.4375,REVIEW,"The payment amount is Rs 4,549.",The receiver has 12 earlier successful receipts.,The payment type is P2P.
+T0084678,0.651603807968482,0.1891891891891892,REVIEW,"The payment amount is Rs 2,800.","The receiver is a person, not a merchant.",The payer's previous attempt was 2309 seconds earlier.
+T0084699,0.650195712474287,0.1891891891891892,REVIEW,The receiver has 16 earlier successful receipts.,"The payment amount is Rs 3,310.","The receiver is a person, not a merchant."
+T0084776,0.6855047837893581,0.1891891891891892,REVIEW,"The payment amount is Rs 10,000.","The receiver is a person, not a merchant.",The payment type is P2P.
+T0084850,0.9206039288299402,0.7727272727272727,REVIEW,"The receiver is a person, not a merchant.",The payer received Rs 628 in the previous hour.,The amount is 0.9 times the money the payer received in the previous 24 hours.
+T0084897,0.6690529666565532,0.1891891891891892,REVIEW,"The payment amount is Rs 8,368.",The receiver has 12 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0084910,0.5550055068617514,0.1891891891891892,REVIEW,"The payment amount is Rs 4,301.","The receiver is a person, not a merchant.",The payer has never successfully paid this receiver before.
+T0084915,0.5363948952970239,0.1891891891891892,REVIEW,The receiver has 9 earlier successful receipts.,"The receiver is a person, not a merchant.",The payment type is P2P.
+T0085074,0.6042945814722468,0.1891891891891892,REVIEW,The receiver has 8 earlier successful receipts.,"The payment amount is Rs 2,100.","The receiver is a person, not a merchant."
+T0085105,0.9855610069132411,1.0,BLOCK,"The payment amount is Rs 5,494.","The receiver is a person, not a merchant.",This device is new for this payer.
+T0085106,0.9882557329500765,1.0,BLOCK,The payer first used this device 0 minutes ago.,"The payment amount is Rs 2,712.","The receiver is a person, not a merchant."
+T0085107,0.9916118234575423,1.0,BLOCK,The payer first used this device 2 minutes ago.,"The payment amount is Rs 4,143.","The receiver is a person, not a merchant."
+T0085108,0.8320737624841721,0.4375,REVIEW,The payer first used this device 3 minutes ago.,"The receiver is a person, not a merchant.",The payment was started by vpa id.
+T0085110,0.9872631899932997,1.0,BLOCK,The payer first used this device 6 minutes ago.,"The receiver is a person, not a merchant.","The payment amount is Rs 2,866."
+T0085112,0.9887569346645098,1.0,BLOCK,"The payment amount is Rs 27,806.","The receiver is a person, not a merchant.",The payer's previous attempt was 124 seconds earlier.
+T0085113,0.9851976086364418,1.0,BLOCK,"The payment amount is Rs 17,804.","The receiver got Rs 30,673 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0085186,0.8138084172715485,0.4375,REVIEW,"The payment amount is Rs 5,279.",The receiver has 15 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0085187,0.7889474651438952,0.4375,REVIEW,"The payment amount is Rs 7,514.",The receiver has 15 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0085188,0.7335832105168021,0.3448275862068966,REVIEW,The receiver has 15 earlier successful receipts.,"The receiver is a person, not a merchant.","The payment amount is Rs 2,017."
+T0085195,0.5609976498371878,0.1891891891891892,REVIEW,"The payment amount is Rs 1,800.","The receiver is a person, not a merchant.",The receiver's account is 173 days old.
+T0085333,0.5576814717688174,0.1891891891891892,REVIEW,The receiver's account is 160 days old.,"The receiver is a person, not a merchant.",The payment type is P2P.
+T0085452,0.9581786473127036,0.84,BLOCK,"The receiver got Rs 2,084 in the previous 24 hours.","The payment amount is Rs 7,500.",The payer's previous attempt was 1718 seconds earlier.
+T0085456,0.8091682164084957,0.4375,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 1,921.","The payer received Rs 9,584 in the previous hour."
+T0085463,0.8843348861542836,0.660377358490566,REVIEW,"The payment amount is Rs 6,948.","The receiver is a person, not a merchant.","The payer received Rs 9,584 in the previous hour."
+T0085702,0.7543165361341467,0.4375,REVIEW,"The payment amount is Rs 3,764.","The receiver is a person, not a merchant.",The receiver has 7 earlier successful receipts.
+T0085733,0.9415776672244284,0.7727272727272727,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 3,425.",The amount is 0.9 times the money the payer received in the previous 24 hours.
+T0085770,0.9884215242472759,1.0,BLOCK,This device is new for this payer.,"The receiver is a person, not a merchant.",The payment amount is Rs 1.
+T0085772,0.9864645875844109,1.0,BLOCK,"The payment amount is Rs 19,245.",The payer first used this device 1 minute ago.,The payer's previous attempt was 100 seconds earlier.
+T0085775,0.9869301495059896,1.0,BLOCK,"The payment amount is Rs 4,126.",The payer's previous attempt was 173 seconds earlier.,"The receiver got Rs 19,246 in the previous 24 hours."
+T0085783,0.9805276906124534,1.0,BLOCK,"The payment amount is Rs 5,208.","The receiver is a person, not a merchant.",The payer first used this device 20 minutes ago.
+T0085784,0.9910537498319585,1.0,BLOCK,"The payment amount is Rs 4,464.","The receiver got Rs 5,208 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0085804,0.9820704849770548,1.0,BLOCK,"The payment amount is Rs 7,991.",The receiver has 9 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0085805,0.9852772295921167,1.0,BLOCK,"The payment amount is Rs 19,999.","The receiver is a person, not a merchant.","The receiver got Rs 7,991 in the previous 24 hours."
+T0085807,0.9902061059320174,1.0,BLOCK,"The payment amount is Rs 7,820.","The receiver is a person, not a merchant.",The payer first used this device 10 minutes ago.
+T0085808,0.9692363755050835,0.9130434782608695,BLOCK,"The payment amount is Rs 10,587.","The receiver is a person, not a merchant.","The receiver got Rs 7,820 in the previous 24 hours."
+T0085812,0.8240708417712902,0.4375,REVIEW,This device is new for this payer.,"The receiver is a person, not a merchant.",The payment was started by vpa id.
+T0085813,0.9827129677732341,1.0,BLOCK,"The payment amount is Rs 14,851.",The payer's previous attempt was 259 seconds earlier.,"The receiver is a person, not a merchant."
+T0085814,0.9278685186536718,0.7727272727272727,REVIEW,"The payment amount is Rs 14,448.","The receiver is a person, not a merchant.",The amount is 1.0 times the money the payer received in the previous 24 hours.
+T0085815,0.9741154896462879,0.9130434782608695,BLOCK,"The receiver got Rs 14,951 in the previous 24 hours.","The payment amount is Rs 1,999.",The payer's previous attempt was 305 seconds earlier.
+T0085816,0.9796557801311873,0.9130434782608695,BLOCK,"The payment amount is Rs 4,999.","The receiver got Rs 16,950 in the previous 24 hours.",The payer's previous attempt was 178 seconds earlier.
+T0085818,0.7907987678239501,0.4375,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 1,710.","The payer received Rs 21,949 in the previous hour."
+T0085820,0.9427603474032737,0.7727272727272727,REVIEW,"The payment amount is Rs 4,853.","The receiver is a person, not a merchant.","The payer received Rs 21,949 in the previous hour."
+T0085906,0.9230268828336744,0.7727272727272727,REVIEW,"The receiver got Rs 21,949 in the previous 24 hours.","The receiver is a person, not a merchant.",The receiver has 12 earlier successful receipts.
+T0085914,0.8604695233138568,0.660377358490566,REVIEW,The receiver's account is 161 days old.,"The receiver is a person, not a merchant.",The payment amount is Rs 977.
+T0085959,0.9244673282981146,0.7727272727272727,REVIEW,"The receiver got Rs 23,372 in the previous 24 hours.","The receiver is a person, not a merchant.",The receiver has 10 earlier successful receipts.
+T0085961,0.9632334862187487,0.84,BLOCK,"The receiver got Rs 24,359 in the previous 24 hours.",The payer's previous attempt was 221 seconds earlier.,"The receiver is a person, not a merchant."
+T0086007,0.545135487456733,0.1891891891891892,REVIEW,"The payment amount is Rs 3,300.",The receiver has 8 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0086113,0.5353624963385314,0.1891891891891892,REVIEW,"The receiver is a person, not a merchant.",The payer's previous attempt was 413 seconds earlier.,The payment type is P2P.
+T0086120,0.6238083311034737,0.1891891891891892,REVIEW,"The payer received Rs 1,663 in the previous hour.","The receiver is a person, not a merchant.",The payment type is P2P.
+T0086158,0.8166369380933214,0.4375,REVIEW,"The payment amount is Rs 4,300.","The receiver is a person, not a merchant.",The receiver's account is 116 days old.
+T0086321,0.8618869546428732,0.660377358490566,REVIEW,The receiver has 17 earlier successful receipts.,"The receiver is a person, not a merchant.","The payment amount is Rs 2,002."
+T0086374,0.5967787696101091,0.1891891891891892,REVIEW,The receiver has 11 earlier successful receipts.,"The payment amount is Rs 7,500.","The receiver is a person, not a merchant."
+T0086404,0.6381599877914231,0.1891891891891892,REVIEW,"The receiver is a person, not a merchant.","The receiver got Rs 1,663 in the previous 24 hours.",The receiver has 9 earlier successful receipts.
+T0086406,0.8728686169333025,0.660377358490566,REVIEW,"The receiver got Rs 2,426 in the previous 24 hours.","The receiver is a person, not a merchant.",The payer's previous attempt was 153 seconds earlier.
+T0086407,0.6555062437148789,0.1891891891891892,REVIEW,"The receiver is a person, not a merchant.","The payer received Rs 1,463 in the previous hour.",The receiver's account is 162 days old.
+T0086408,0.747084810760977,0.3448275862068966,REVIEW,"The payer received Rs 1,463 in the previous hour.","The receiver is a person, not a merchant.",The receiver's account is 167 days old.
+T0086410,0.9149354700918619,0.660377358490566,REVIEW,"The receiver got Rs 3,126 in the previous 24 hours.","The receiver is a person, not a merchant.",The payer's previous attempt was 369 seconds earlier.
+T0086413,0.9109264872720275,0.660377358490566,REVIEW,"The receiver got Rs 4,050 in the previous 24 hours.","The receiver is a person, not a merchant.",The payer's previous attempt was 374 seconds earlier.
+T0086448,0.6792053381175998,0.1891891891891892,REVIEW,The receiver has 10 earlier successful receipts.,"The receiver is a person, not a merchant.",The payment type is P2P.
+T0086451,0.8532835442397776,0.660377358490566,REVIEW,"The receiver is a person, not a merchant.","The payer received Rs 1,200 in the previous hour.",The payment type is P2P.
+T0086452,0.741021011610254,0.3448275862068966,REVIEW,"The receiver got Rs 1,200 in the previous 24 hours.","The receiver is a person, not a merchant.",The payer's previous attempt was 225 seconds earlier.
+T0086455,0.9554730436214272,0.84,REVIEW,"The payment amount is Rs 2,238.","The receiver got Rs 2,600 in the previous 24 hours.",The payer's previous attempt was 244 seconds earlier.
+T0086459,0.8303710649955416,0.4375,REVIEW,"The receiver is a person, not a merchant.",The amount is 0.4 times the money the payer received in the previous 24 hours.,"The payer received Rs 4,838 in the previous hour."
+T0086462,0.8911792147652046,0.660377358490566,REVIEW,"The receiver is a person, not a merchant.","The payer received Rs 4,838 in the previous hour.","The payment amount is Rs 1,346."
+T0086567,0.7107422264945967,0.3448275862068966,REVIEW,The receiver has 13 earlier successful receipts.,"The payment amount is Rs 2,828.","The receiver is a person, not a merchant."
+T0086582,0.6803521877716132,0.1891891891891892,REVIEW,"The payment amount is Rs 100,000.",The receiver has 13 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0086630,0.643921461970734,0.1891891891891892,REVIEW,"The payment amount is Rs 11,585.",The receiver has 13 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0086863,0.6766350464257382,0.1891891891891892,REVIEW,"The payment amount is Rs 7,347.",The receiver has 14 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0086951,0.7305541653761073,0.3448275862068966,REVIEW,"The receiver is a person, not a merchant.",The receiver has 15 earlier successful receipts.,The receiver's account is 150 days old.
+T0086974,0.5724016601086288,0.1891891891891892,REVIEW,The amount is 1.0 times the money the payer received in the previous 24 hours.,"The receiver is a person, not a merchant.","The payment amount is Rs 1,899."
+T0086995,0.9314024887053372,0.7727272727272727,REVIEW,"The payment amount is Rs 2,974.",The receiver has 20 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0087080,0.6405634876119967,0.1891891891891892,REVIEW,The receiver has 9 earlier successful receipts.,"The receiver is a person, not a merchant.","The payment amount is Rs 1,700."
+T0087087,0.9407143259383715,0.7727272727272727,REVIEW,"The payment amount is Rs 4,813.",The receiver has 13 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0087088,0.9910255508575707,1.0,BLOCK,"The payment amount is Rs 7,710.","The receiver is a person, not a merchant.",The payer first used this device 1 minute ago.
+T0087089,0.9913639924383028,1.0,BLOCK,"The payment amount is Rs 9,975.","The receiver is a person, not a merchant.",The payer first used this device 1 minute ago.
+T0087090,0.9888535911527214,1.0,BLOCK,"The payment amount is Rs 4,999.","The receiver is a person, not a merchant.",The receiver has 13 earlier successful receipts.
+T0087091,0.991913610072544,1.0,BLOCK,"The payment amount is Rs 31,752.","The receiver is a person, not a merchant.","The receiver got Rs 4,999 in the previous 24 hours."
+T0087173,0.6180191698648493,0.1891891891891892,REVIEW,"The receiver is a person, not a merchant.",The receiver's account is 128 days old.,The receiver has 10 earlier successful receipts.
+T0087192,0.5401671659547921,0.1891891891891892,REVIEW,"The payment amount is Rs 5,613.","The receiver is a person, not a merchant.",The receiver's account is 118 days old.
+T0087270,0.9189704498127012,0.7727272727272727,REVIEW,"The payment amount is Rs 7,000.",The receiver has 13 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0087271,0.9727401660177803,0.9130434782608695,BLOCK,"The payment amount is Rs 10,500.","The receiver got Rs 7,000 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0087279,0.9768798582004069,0.9130434782608695,BLOCK,"The payment amount is Rs 11,891.","The receiver got Rs 17,500 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0087283,0.9787486528770183,0.9130434782608695,BLOCK,"The receiver got Rs 29,391 in the previous 24 hours.","The payment amount is Rs 15,000.","The receiver is a person, not a merchant."
+T0087285,0.8485742635087342,0.660377358490566,REVIEW,"The payment amount is Rs 6,282.","The receiver is a person, not a merchant.","The payer received Rs 44,391 in the previous hour."
+T0087325,0.8775406926026138,0.660377358490566,REVIEW,"The payment amount is Rs 13,741.","The receiver is a person, not a merchant.",The payment type is P2P.
+T0087329,0.9041224719069697,0.660377358490566,REVIEW,"The payment amount is Rs 11,242.","The receiver is a person, not a merchant.",The receiver has 15 earlier successful receipts.
+T0087510,0.8088468589773792,0.4375,REVIEW,The receiver has 13 earlier successful receipts.,"The payment amount is Rs 2,800.","The receiver is a person, not a merchant."
+T0087550,0.9197488540633264,0.7727272727272727,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 2,666.","The payer received Rs 2,800 in the previous hour."
+T0087570,0.6854058222719314,0.1891891891891892,REVIEW,"The receiver is a person, not a merchant.",The receiver has 7 earlier successful receipts.,"The payment amount is Rs 1,461."
+T0087605,0.850819072916439,0.660377358490566,REVIEW,The receiver has 10 earlier successful receipts.,"The payment amount is Rs 2,504.","The receiver is a person, not a merchant."
+T0087627,0.8724608481406187,0.660377358490566,REVIEW,The receiver has 16 earlier successful receipts.,"The payment amount is Rs 8,648.","The receiver is a person, not a merchant."
+T0087667,0.7236707432346361,0.3448275862068966,REVIEW,"The payment amount is Rs 15,000.",The receiver has 9 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0087682,0.8499124035570482,0.660377358490566,REVIEW,"The payment amount is Rs 7,000.",The receiver has 9 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0087786,0.6711912122070292,0.1891891891891892,REVIEW,"The payment amount is Rs 26,500.",The receiver has 11 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0087836,0.9881786293813491,1.0,BLOCK,The receiver has 11 earlier successful receipts.,"The receiver is a person, not a merchant.","The payment amount is Rs 9,043."
+T0087838,0.9930951653971796,1.0,BLOCK,"The payment amount is Rs 4,719.",The payer first used this device 1 minute ago.,"The receiver is a person, not a merchant."
+T0087839,0.9709849776011513,0.9130434782608695,BLOCK,The payer first used this device 2 minutes ago.,"The receiver is a person, not a merchant.",The receiver has 11 earlier successful receipts.
+T0087841,0.9830386409847821,1.0,BLOCK,"The payment amount is Rs 9,999.",The payer first used this device 3 minutes ago.,"The receiver is a person, not a merchant."
+T0087845,0.9763749415034343,0.9130434782608695,BLOCK,"The receiver is a person, not a merchant.","The payment amount is Rs 10,022.",The receiver has 9 earlier successful receipts.
+T0087851,0.6994899056897489,0.3448275862068966,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 9,775.","The payer received Rs 9,999 in the previous hour."
+T0087906,0.8380096649403862,0.4375,REVIEW,"The payment amount is Rs 6,500.",The receiver has 10 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0087909,0.8840599589278382,0.660377358490566,REVIEW,"The payment amount is Rs 10,000.","The receiver is a person, not a merchant.",The receiver has 17 earlier successful receipts.
+T0087911,0.6032463705376888,0.1891891891891892,REVIEW,"The payment amount is Rs 18,000.",The receiver has 9 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0087912,0.9710707967752051,0.9130434782608695,BLOCK,"The payment amount is Rs 7,933.","The receiver got Rs 6,500 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0087914,0.9625403244197756,0.84,BLOCK,"The payment amount is Rs 10,584.","The receiver got Rs 14,433 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0087931,0.674452607920501,0.1891891891891892,REVIEW,"The payment amount is Rs 7,478.","The receiver is a person, not a merchant.","The payer received Rs 25,017 in the previous hour."
+T0087934,0.9204007969174,0.7727272727272727,REVIEW,"The payment amount is Rs 9,659.","The receiver is a person, not a merchant.","The payer received Rs 25,017 in the previous hour."
+T0087936,0.8960021375228164,0.660377358490566,REVIEW,"The receiver is a person, not a merchant.","The receiver got Rs 10,022 in the previous 24 hours.","The payment amount is Rs 7,000."
+T0087951,0.934042073414567,0.7727272727272727,REVIEW,"The payment amount is Rs 11,652.","The receiver is a person, not a merchant.",The receiver has 13 earlier successful receipts.
+T0087957,0.7571831042511022,0.4375,REVIEW,"The payment amount is Rs 4,817.",The payer's previous attempt was 1533 seconds earlier.,"The receiver is a person, not a merchant."
+T0088200,0.6487139680648714,0.1891891891891892,REVIEW,"The payment amount is Rs 5,208.",The receiver has 10 earlier successful receipts.,The payment type is P2P.
+T0088228,0.7674184824979083,0.4375,REVIEW,"The payment amount is Rs 36,965.",The receiver has 16 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0088229,0.9361969745031142,0.7727272727272727,REVIEW,"The receiver got Rs 36,967 in the previous 24 hours.","The payment amount is Rs 19,968.","The receiver is a person, not a merchant."
+T0088231,0.645747519862247,0.1891891891891892,REVIEW,"The payment amount is Rs 33,721.","The receiver is a person, not a merchant.","The payer received Rs 56,934 in the previous hour."
+T0088233,0.7274971817733421,0.3448275862068966,REVIEW,The receiver has 9 earlier successful receipts.,"The receiver is a person, not a merchant.",The payment type is P2P.
+T0088235,0.8875668313242253,0.660377358490566,REVIEW,"The payment amount is Rs 34,828.","The receiver is a person, not a merchant.",The receiver has 10 earlier successful receipts.
+T0088253,0.9345075378066897,0.7727272727272727,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 32,169.",The amount is 0.9 times the money the payer received in the previous 24 hours.
+T0088257,0.9754012518988454,0.9130434782608695,BLOCK,"The payment amount is Rs 17,433.","The receiver is a person, not a merchant.","The receiver got Rs 9,999 in the previous 24 hours."
+T0088315,0.8445535108410379,0.657853397175203,REVIEW,"The payment amount is Rs 2,621.",The payer's previous attempt was 219 seconds earlier.,"The receiver is a person, not a merchant."
+T0088319,0.6841911677905322,0.1891891891891892,REVIEW,"The payment amount is Rs 8,500.","The receiver is a person, not a merchant.",The payer's previous attempt was 881 seconds earlier.
+T0088333,0.8168165848749074,0.4375,REVIEW,"The payer received Rs 4,255 in the previous hour.","The receiver is a person, not a merchant.","The payment amount is Rs 1,483."
+T0088338,0.6947697434341522,0.3448275862068966,REVIEW,"The payer received Rs 2,535 in the previous hour.",The amount is 0.7 times the money the payer received in the previous 24 hours.,"The receiver is a person, not a merchant."
+T0088383,0.8735144884113153,0.660377358490566,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 2,758.",The receiver's account is 168 days old.
+T0088441,0.6262423029609702,0.1891891891891892,REVIEW,The receiver has 10 earlier successful receipts.,"The payment amount is Rs 2,830.","The receiver is a person, not a merchant."
+T0088613,0.5728471398178652,0.1891891891891892,REVIEW,"The payment amount is Rs 6,500.",The receiver has 11 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0088697,0.975189526137654,0.9130434782608695,BLOCK,"The receiver got Rs 56,934 in the previous 24 hours.","The receiver is a person, not a merchant.",The receiver has 18 earlier successful receipts.
+T0088698,0.9755757821312346,0.9130434782608695,BLOCK,"The receiver got Rs 56,934 in the previous 24 hours.","The receiver is a person, not a merchant.",The payer first used this device 0 minutes ago.
+T0088699,0.9652631194668584,0.9130434782608695,BLOCK,"The receiver got Rs 56,934 in the previous 24 hours.","The receiver is a person, not a merchant.",The payer first used this device 2 minutes ago.
+T0088703,0.9634354876480455,0.84,BLOCK,The payer first used this device 8 minutes ago.,"The payment amount is Rs 2,674.","The receiver is a person, not a merchant."
+T0088704,0.9585480438870853,0.84,BLOCK,"The payment amount is Rs 3,550.",The payer's previous attempt was 258 seconds earlier.,"The receiver is a person, not a merchant."
+T0088715,0.8054718080841863,0.4375,REVIEW,"The receiver is a person, not a merchant.",The receiver's account is 116 days old.,The payer received Rs 2 in the previous hour.
+T0088743,0.8054065126631664,0.4375,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 2,500.",The receiver's account is 166 days old.
+T0088849,0.9592106275927582,0.84,BLOCK,"The receiver is a person, not a merchant.",This device is new for this payer.,The payment was started by vpa id.
+T0088850,0.9853031632273942,1.0,BLOCK,"The payment amount is Rs 4,999.","The receiver is a person, not a merchant.",The payer first used this device 1 minute ago.
+T0088875,0.9264530162471695,0.7727272727272727,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 4,833.",The amount is 1.0 times the money the payer received in the previous 24 hours.
+T0088877,0.9325731461961358,0.7727272727272727,REVIEW,"The payment amount is Rs 4,968.","The receiver is a person, not a merchant.",The receiver's account is 123 days old.
+T0088880,0.9221485105947275,0.7727272727272727,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 4,397.",The amount is 0.9 times the money the payer received in the previous 24 hours.
+T0088908,0.8627626171051004,0.660377358490566,REVIEW,"The payment amount is Rs 23,826.",The receiver has 18 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0088919,0.972322279935217,0.9130434782608695,BLOCK,"The receiver got Rs 23,826 in the previous 24 hours.","The payment amount is Rs 18,498.","The receiver is a person, not a merchant."
+T0089103,0.6213442788083171,0.1891891891891892,REVIEW,"The payment amount is Rs 3,100.",The receiver has 17 earlier successful receipts.,The payment type is P2P.
+T0089143,0.9872115323473019,1.0,BLOCK,"The receiver is a person, not a merchant.",This device is new for this payer.,The payment was started by vpa id.
+T0089144,0.992025047331043,1.0,BLOCK,"The payment amount is Rs 4,786.","The receiver is a person, not a merchant.",The payer's previous attempt was 274 seconds earlier.
+T0089146,0.9905123289517074,1.0,BLOCK,"The payment amount is Rs 4,348.",The payer's previous attempt was 111 seconds earlier.,"The receiver is a person, not a merchant."
+T0089149,0.9877525682333073,1.0,BLOCK,"The receiver got Rs 9,136 in the previous 24 hours.","The receiver is a person, not a merchant.","The payment amount is Rs 1,999."
+T0089246,0.6876947492966872,0.256807512920346,REVIEW,"The payment amount is Rs 4,900.",The receiver has 20 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0089319,0.8733702643391656,0.660377358490566,REVIEW,The receiver has 15 earlier successful receipts.,"The payment amount is Rs 2,500.","The receiver is a person, not a merchant."
+T0089321,0.9498524870928977,0.7727272727272727,REVIEW,"The receiver got Rs 2,500 in the previous 24 hours.","The payment amount is Rs 2,700.","The receiver is a person, not a merchant."
+T0089423,0.9876808093929945,1.0,BLOCK,The receiver has 9 earlier successful receipts.,"The receiver is a person, not a merchant.","The payment amount is Rs 51,504."
+T0089430,0.7218199376743114,0.3448275862068966,REVIEW,"The payment amount is Rs 4,200.",The receiver has 9 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0089434,0.9812370882628881,1.0,BLOCK,"The receiver got Rs 51,504 in the previous 24 hours.","The payment amount is Rs 4,244.","The receiver is a person, not a merchant."
+T0089464,0.7015808159369561,0.3448275862068966,REVIEW,"The payment amount is Rs 13,121.","The receiver is a person, not a merchant.",The receiver has 7 earlier successful receipts.
+T0089485,0.8954009212032988,0.660377358490566,REVIEW,"The payment amount is Rs 6,646.","The receiver is a person, not a merchant.",The receiver has 16 earlier successful receipts.
+T0089731,0.7494698360677006,0.3448275862068966,REVIEW,"The payment amount is Rs 7,588.",The receiver has 9 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0089872,0.6967558420890315,0.3448275862068966,REVIEW,"The payment amount is Rs 5,765.","The receiver is a person, not a merchant.",The receiver has 7 earlier successful receipts.
+T0090099,0.7875722366726525,0.4375,REVIEW,"The receiver is a person, not a merchant.",The receiver's account is 158 days old.,"The payment amount is Rs 2,355."
+T0090182,0.676800512499716,0.1891891891891892,REVIEW,The payer received Rs 270 in the previous hour.,"The receiver is a person, not a merchant.",The amount is 0.9 times the money the payer received in the previous 24 hours.
+T0090199,0.8980856547331131,0.660377358490566,REVIEW,"The receiver is a person, not a merchant.","The payer received Rs 1,399 in the previous hour.",The receiver's account is 143 days old.
+T0090205,0.9298277502835115,0.7727272727272727,REVIEW,"The payment amount is Rs 3,573.","The receiver is a person, not a merchant.",The receiver has 17 earlier successful receipts.
+T0090252,0.7900887248356084,0.4375,REVIEW,"The receiver is a person, not a merchant.",The receiver's account is 154 days old.,The receiver has 10 earlier successful receipts.
+T0090386,0.6896700965092294,0.3448275862068966,REVIEW,"The payment amount is Rs 5,500.",The receiver has 12 earlier successful receipts.,"The receiver got Rs 2,077 in the previous 24 hours."
+T0090583,0.7217242234557031,0.3448275862068966,REVIEW,"The payment amount is Rs 15,461.",The receiver has 24 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0090728,0.813895524639685,0.4375,REVIEW,"The payment amount is Rs 6,489.",The receiver has 19 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0090738,0.9465034759627433,0.7727272727272727,REVIEW,"The payment amount is Rs 5,220.","The receiver got Rs 6,489 in the previous 24 hours.",The payer's previous attempt was 370 seconds earlier.
+T0090740,0.9769694515125045,0.9130434782608695,BLOCK,"The receiver got Rs 11,709 in the previous 24 hours.","The payment amount is Rs 7,764.","The receiver is a person, not a merchant."
+T0090745,0.9695625630365374,0.9130434782608695,BLOCK,"The receiver got Rs 19,473 in the previous 24 hours.","The payment amount is Rs 9,744.",The payer's previous attempt was 321 seconds earlier.
+T0090747,0.970999147041801,0.9130434782608695,BLOCK,"The receiver got Rs 29,217 in the previous 24 hours.","The payment amount is Rs 9,962.",The payer's previous attempt was 175 seconds earlier.
+T0090755,0.8367502856526795,0.4375,REVIEW,"The payment amount is Rs 4,772.","The receiver is a person, not a merchant.","The payer received Rs 39,179 in the previous hour."
+T0090763,0.9076728063770511,0.660377358490566,REVIEW,"The payment amount is Rs 8,757.","The receiver is a person, not a merchant.","The payer received Rs 39,179 in the previous hour."
+T0090771,0.9343124103120422,0.7727272727272727,REVIEW,"The payment amount is Rs 6,385.","The receiver is a person, not a merchant.","The payer received Rs 39,179 in the previous hour."
+T0090789,0.9011993357912329,0.660377358490566,REVIEW,"The payment amount is Rs 8,646.","The receiver is a person, not a merchant.",The amount is 0.2 times the money the payer received in the previous 24 hours.
+T0090809,0.7201444340836423,0.3448275862068966,REVIEW,"The payment amount is Rs 4,924.","The receiver is a person, not a merchant.",The payment type is P2P.
+T0090838,0.6076247736275471,0.1891891891891892,REVIEW,The receiver has 8 earlier successful receipts.,"The receiver is a person, not a merchant.",The payment type is P2P.
+T0090895,0.9602381749901198,0.84,BLOCK,"The receiver is a person, not a merchant.","The payment amount is Rs 4,702.","The receiver got Rs 6,385 in the previous 24 hours."
+T0090912,0.9301765141441358,0.7727272727272727,REVIEW,"The receiver is a person, not a merchant.","The receiver got Rs 8,757 in the previous 24 hours.",The receiver's account is 158 days old.
+T0090929,0.8648036108053738,0.660377358490566,REVIEW,"The receiver is a person, not a merchant.","The payer received Rs 1,930 in the previous hour.","The payment amount is Rs 1,747."
+T0090964,0.8546724482464213,0.660377358490566,REVIEW,"The payment amount is Rs 2,200.",The amount is 0.7 times the money the payer received in the previous 24 hours.,"The receiver is a person, not a merchant."
+T0091029,0.8806499724253588,0.660377358490566,REVIEW,The receiver has 8 earlier successful receipts.,"The payment amount is Rs 5,659.","The receiver is a person, not a merchant."
+T0091322,0.5587313256017247,0.1891891891891892,REVIEW,"The payment amount is Rs 2,800.","The receiver is a person, not a merchant.",The receiver's account is 188 days old.
+T0091355,0.881443826141108,0.660377358490566,REVIEW,The receiver has 10 earlier successful receipts.,"The payment amount is Rs 37,000.","The receiver is a person, not a merchant."
+T0091400,0.8578390158155214,0.660377358490566,REVIEW,"The payment amount is Rs 19,000.",The receiver has 18 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0091415,0.9658300052335991,0.9130434782608695,BLOCK,"The payment amount is Rs 10,500.","The receiver got Rs 19,000 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0091520,0.6317922836508532,0.1891891891891892,REVIEW,"The payment amount is Rs 5,000.","The receiver is a person, not a merchant.",The receiver has 7 earlier successful receipts.
+T0091597,0.8787636619734923,0.660377358490566,REVIEW,This device is new for this payer.,"The receiver is a person, not a merchant.",The payment amount is Rs 1.
+T0091598,0.9772379786907427,0.9130434782608695,BLOCK,"The payment amount is Rs 13,590.",The payer first used this device 7 minutes ago.,The payer's previous attempt was 461 seconds earlier.
+T0091601,0.8415872556277852,0.5385128880890135,REVIEW,"The payer received Rs 13,591 in the previous hour.","The receiver is a person, not a merchant.",The amount is 0.0 times the money the payer received in the previous 24 hours.
+T0091604,0.9171235447746618,0.7727272727272727,REVIEW,"The payment amount is Rs 13,004.","The receiver is a person, not a merchant.",The receiver has 11 earlier successful receipts.
+T0091780,0.9043232349909802,0.660377358490566,REVIEW,"The payment amount is Rs 3,205.",The receiver has 18 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0091947,0.8193978884927199,0.4375,REVIEW,"The payment amount is Rs 4,900.","The receiver is a person, not a merchant.",The receiver has 13 earlier successful receipts.
+T0091980,0.9224246313125026,0.7727272727272727,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 9,587.",The amount is 0.9 times the money the payer received in the previous 24 hours.
+T0092006,0.7787117157326671,0.4375,REVIEW,"The payment amount is Rs 14,483.",The receiver has 10 earlier successful receipts.,The payment type is P2P.
+T0092010,0.9023574421618619,0.660377358490566,REVIEW,"The receiver is a person, not a merchant.",The amount is 0.9 times the money the payer received in the previous 24 hours.,"The payer received Rs 2,923 in the previous hour."
+T0092116,0.9613743368965775,0.84,BLOCK,"The payment amount is Rs 24,447.",This device is new for this payer.,"The receiver is a person, not a merchant."
+T0092117,0.9811428841682214,1.0,BLOCK,The payer's previous attempt was 241 seconds earlier.,"The payment amount is Rs 4,999.","The receiver got Rs 24,447 in the previous 24 hours."
+T0092118,0.8333980808304046,0.4375,REVIEW,"The payment amount is Rs 4,640.","The receiver is a person, not a merchant.","The payer received Rs 29,446 in the previous hour."
+T0092119,0.9766160424673676,0.9130434782608695,BLOCK,"The payment amount is Rs 20,858.","The receiver is a person, not a merchant.",The receiver's account is 147 days old.
+T0092122,0.5950143403801964,0.1891891891891892,REVIEW,"The payment amount is Rs 2,017.",The receiver has 8 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0092574,0.8867048487629092,0.660377358490566,REVIEW,"The payment amount is Rs 12,500.",The receiver has 14 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0092635,0.9007888991194556,0.660377358490566,REVIEW,"The receiver is a person, not a merchant.",The receiver has 13 earlier successful receipts.,This device is new for this payer.
+T0092638,0.9902746431215361,1.0,BLOCK,"The payment amount is Rs 4,999.","The receiver is a person, not a merchant.",The payer's previous attempt was 438 seconds earlier.
+T0092643,0.9582472953972101,0.84,BLOCK,"The receiver is a person, not a merchant.","The payment amount is Rs 4,288.",The amount is 0.8 times the money the payer received in the previous 24 hours.
+T0092678,0.6892251690169262,0.3448275862068966,REVIEW,"The payment amount is Rs 10,870.",The receiver has 9 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0092777,0.8259656841349564,0.4375,REVIEW,"The payment amount is Rs 3,473.",The receiver has 11 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0092830,0.560728101916197,0.1891891891891892,REVIEW,The receiver has 11 earlier successful receipts.,"The receiver is a person, not a merchant.",The payment type is P2P.
+T0092944,0.9298724556364265,0.7727272727272727,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 7,940.",The amount is 0.9 times the money the payer received in the previous 24 hours.
+T0092947,0.8747698713029316,0.660377358490566,REVIEW,"The payment amount is Rs 6,500.",The receiver has 10 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0092953,0.7142972366089317,0.3448275862068966,REVIEW,"The receiver is a person, not a merchant.",This device is new for this payer.,"The payment amount is Rs 1,821."
+T0092956,0.9823548341013022,1.0,BLOCK,The payer first used this device 1 minute ago.,"The receiver is a person, not a merchant.","The payment amount is Rs 2,822."
+T0092959,0.9890609283076988,1.0,BLOCK,The payer first used this device 3 minutes ago.,"The receiver is a person, not a merchant.","The payment amount is Rs 7,560."
+T0092963,0.957343524944693,0.84,BLOCK,The payer first used this device 4 minutes ago.,"The payment amount is Rs 2,225.","The receiver is a person, not a merchant."
+T0092973,0.9693435219107984,0.9130434782608695,BLOCK,"The receiver got Rs 2,225 in the previous 24 hours.","The payment amount is Rs 2,725.","The receiver is a person, not a merchant."
+T0092982,0.8869811589615856,0.660377358490566,REVIEW,"The payment amount is Rs 2,392.","The receiver is a person, not a merchant.","The payer received Rs 4,950 in the previous hour."
+T0092986,0.5823996154735935,0.1891891891891892,REVIEW,"The payment amount is Rs 36,785.",The receiver has 17 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0093006,0.9026274202111203,0.660377358490566,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 2,066.",The receiver's account is 130 days old.
+T0093158,0.5756409272213202,0.1891891891891892,REVIEW,The receiver has 18 earlier successful receipts.,"The receiver is a person, not a merchant.",The payment was started by qr scan.
+T0093423,0.5895327548088226,0.1891891891891892,REVIEW,The receiver has 16 earlier successful receipts.,"The payment amount is Rs 3,305.","The receiver is a person, not a merchant."
+T0093451,0.5806035237514993,0.1891891891891892,REVIEW,The receiver has 11 earlier successful receipts.,"The receiver is a person, not a merchant.","The payment amount is Rs 1,323."
+T0093455,0.9200191655524119,0.7727272727272727,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 8,433.",The receiver's account is 149 days old.
+T0093457,0.902216517641773,0.660377358490566,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 7,757.",The amount is 0.9 times the money the payer received in the previous 24 hours.
+T0093458,0.9802907865244078,1.0,BLOCK,"The payment amount is Rs 8,592.","The receiver got Rs 8,433 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0093463,0.981874021869918,1.0,BLOCK,"The payment amount is Rs 13,483.","The receiver got Rs 17,025 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0093467,0.9823991651747529,1.0,BLOCK,"The payment amount is Rs 22,690.","The receiver got Rs 30,508 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0093468,0.9174149767871158,0.7727272727272727,REVIEW,"The payment amount is Rs 13,334.","The receiver is a person, not a merchant.","The payer received Rs 53,198 in the previous hour."
+T0093471,0.9413977463342107,0.7727272727272727,REVIEW,"The payment amount is Rs 7,758.","The receiver is a person, not a merchant.","The payer received Rs 53,198 in the previous hour."
+T0093474,0.985553402350011,1.0,BLOCK,"The receiver got Rs 53,198 in the previous 24 hours.","The payment amount is Rs 38,527.","The receiver is a person, not a merchant."
+T0093482,0.935427005272424,0.7727272727272727,REVIEW,"The payment amount is Rs 21,339.","The receiver is a person, not a merchant.","The payer received Rs 91,725 in the previous hour."
+T0093500,0.8791816770036925,0.660377358490566,REVIEW,"The payment amount is Rs 33,305.","The receiver is a person, not a merchant.","The payer received Rs 74,700 in the previous hour."
+T0093507,0.8115807125725821,0.4375,REVIEW,"The payment amount is Rs 4,154.",The receiver has 10 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0093642,0.7123590772834372,0.3448275862068966,REVIEW,The receiver has 20 earlier successful receipts.,"The receiver is a person, not a merchant.","The payment amount is Rs 2,303."
+T0093734,0.9263288938566049,0.7727272727272727,REVIEW,"The receiver is a person, not a merchant.",This device is new for this payer.,The receiver has 8 earlier successful receipts.
+T0093735,0.9927277186751335,1.0,BLOCK,"The payment amount is Rs 6,130.",The payer first used this device 1 minute ago.,"The receiver is a person, not a merchant."
+T0093736,0.9895642130987096,1.0,BLOCK,The payer first used this device 2 minutes ago.,"The receiver is a person, not a merchant.",The payment was started by vpa id.
+T0093737,0.9895902804478004,1.0,BLOCK,"The payment amount is Rs 10,514.","The receiver is a person, not a merchant.",The payer first used this device 4 minutes ago.
+T0093744,0.92749477117209,0.7727272727272727,REVIEW,"The payment amount is Rs 9,041.","The receiver is a person, not a merchant.","The payer received Rs 10,515 in the previous hour."
+T0093784,0.8007625796382737,0.4375,REVIEW,"The payment amount is Rs 4,100.","The receiver is a person, not a merchant.",The payment type is P2P.
+T0093807,0.6510069699715322,0.1891891891891892,REVIEW,"The payment amount is Rs 18,093.",The receiver has 11 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0093853,0.5888982679557364,0.1891891891891892,REVIEW,The receiver has 17 earlier successful receipts.,"The payment amount is Rs 3,085.","The receiver is a person, not a merchant."
+T0093994,0.8567791965945291,0.660377358490566,REVIEW,"The payment amount is Rs 5,327.",The receiver has 13 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0094193,0.5523430163566394,0.1891891891891892,REVIEW,"The payment amount is Rs 18,500.",The receiver has 11 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0094233,0.9571997838803555,0.84,BLOCK,"The payment amount is Rs 5,862.",The receiver has 21 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0094235,0.9850194009771561,1.0,BLOCK,"The payment amount is Rs 2,740.","The receiver got Rs 8,165 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0094237,0.9895238868953317,1.0,BLOCK,"The payment amount is Rs 7,079.","The receiver got Rs 10,905 in the previous 24 hours.",The payer's previous attempt was 147 seconds earlier.
+T0094346,0.750079507716444,0.3448275862068966,REVIEW,The receiver has 11 earlier successful receipts.,"The payment amount is Rs 2,800.","The receiver is a person, not a merchant."
+T0094427,0.6281697792030075,0.1891891891891892,REVIEW,The receiver has 9 earlier successful receipts.,"The receiver is a person, not a merchant.",The payment type is P2P.
+T0094646,0.664903410948925,0.1891891891891892,REVIEW,"The payment amount is Rs 11,500.","The receiver is a person, not a merchant.",The receiver has 7 earlier successful receipts.
+T0094685,0.7186404146323843,0.3448275862068966,REVIEW,The payer's previous attempt was 368 seconds earlier.,"The receiver got Rs 1,219 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0094694,0.6786817347577344,0.1891891891891892,REVIEW,"The payer received Rs 2,490 in the previous hour.","The receiver is a person, not a merchant.",The payment type is P2P.
+T0094719,0.7887649108842849,0.4375,REVIEW,"The receiver is a person, not a merchant.","The payer received Rs 2,490 in the previous hour.",The amount is 0.5 times the money the payer received in the previous 24 hours.
+T0094851,0.6922383311019,0.3448275862068966,REVIEW,"The payment amount is Rs 3,741.",The receiver has 10 earlier successful receipts.,The payment type is P2P.
+T0094905,0.9832681396863237,1.0,BLOCK,"The receiver is a person, not a merchant.","The payment amount is Rs 9,199.",The receiver has 14 earlier successful receipts.
+T0094906,0.990619052838684,1.0,BLOCK,"The receiver is a person, not a merchant.","The payment amount is Rs 5,044.",The payer first used this device 1 minute ago.
+T0094907,0.988593609664497,1.0,BLOCK,"The receiver is a person, not a merchant.",The payer first used this device 3 minutes ago.,The receiver has 14 earlier successful receipts.
+T0094908,0.9870883609606546,1.0,BLOCK,"The payment amount is Rs 3,399.",The payer first used this device 9 minutes ago.,"The receiver is a person, not a merchant."
+T0094910,0.6976837100359585,0.3448275862068966,REVIEW,The payer received Rs 2 in the previous hour.,"The receiver is a person, not a merchant.",The amount is 0.9 times the money the payer received in the previous 24 hours.
+T0094918,0.7666941355046599,0.4375,REVIEW,"The payment amount is Rs 10,432.",The receiver has 17 earlier successful receipts.,The payment type is P2P.
+T0094919,0.7321019837123388,0.3448275862068966,REVIEW,"The payment amount is Rs 13,308.","The receiver is a person, not a merchant.",The payer's previous attempt was 377 seconds earlier.
+T0094920,0.8963695628158312,0.660377358490566,REVIEW,"The payment amount is Rs 12,331.",The amount is 0.9 times the money the payer received in the previous 24 hours.,"The receiver is a person, not a merchant."
+T0094926,0.7944198468709113,0.4375,REVIEW,"The payment amount is Rs 11,270.",The receiver has 12 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0094927,0.9726734638622249,0.9130434782608695,BLOCK,"The payment amount is Rs 7,505.","The receiver is a person, not a merchant.",The receiver has 8 earlier successful receipts.
+T0094928,0.9267021332696318,0.7727272727272727,REVIEW,"The receiver got Rs 12,331 in the previous 24 hours.","The receiver is a person, not a merchant.",The payer first used this device 0 minutes ago.
+T0094929,0.9779028126461281,0.9130434782608695,BLOCK,"The receiver is a person, not a merchant.","The receiver got Rs 12,331 in the previous 24 hours.",The receiver has 8 earlier successful receipts.
+T0094930,0.9735895577563529,0.9130434782608695,BLOCK,"The payment amount is Rs 4,999.","The receiver is a person, not a merchant.","The receiver got Rs 12,331 in the previous 24 hours."
+T0094931,0.9790514745410809,0.9130434782608695,BLOCK,"The payment amount is Rs 10,457.","The receiver got Rs 17,330 in the previous 24 hours.",The payer's previous attempt was 179 seconds earlier.
+T0094932,0.9672208848806182,0.9130434782608695,BLOCK,"The payment amount is Rs 9,999.","The receiver got Rs 27,787 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0094933,0.8745530421659463,0.660377358490566,REVIEW,"The payment amount is Rs 9,582.","The payer received Rs 25,455 in the previous hour.","The receiver is a person, not a merchant."
+T0094935,0.935567044389924,0.7727272727272727,REVIEW,"The payment amount is Rs 4,488.","The receiver is a person, not a merchant.","The payer received Rs 25,455 in the previous hour."
+T0094938,0.9037284362924527,0.660377358490566,REVIEW,"The payment amount is Rs 9,803.","The receiver is a person, not a merchant.",The receiver has 11 earlier successful receipts.
+T0094941,0.6769741989094703,0.1891891891891892,REVIEW,The receiver has 8 earlier successful receipts.,"The receiver is a person, not a merchant.","The payment amount is Rs 1,487."
+T0095005,0.6357686994337464,0.1891891891891892,REVIEW,The receiver has 15 earlier successful receipts.,"The payment amount is Rs 3,100.","The receiver is a person, not a merchant."
+T0095041,0.86693132505313,0.660377358490566,REVIEW,"The payment amount is Rs 5,630.",The receiver has 24 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0095127,0.9193992336141408,0.7727272727272727,REVIEW,"The payment amount is Rs 8,942.",The receiver has 14 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0095129,0.7471062835163333,0.3448275862068966,REVIEW,This device is new for this payer.,"The payment amount is Rs 2,402.",The receiver has 8 earlier successful receipts.
+T0095145,0.7979953669952199,0.4375,REVIEW,"The payment amount is Rs 18,193.",The receiver has 12 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0095157,0.8887205797935898,0.660377358490566,REVIEW,"The receiver got Rs 18,193 in the previous 24 hours.","The receiver is a person, not a merchant.",The payer's previous attempt was 1709 seconds earlier.
+T0095302,0.9713533258587304,0.9130434782608695,BLOCK,"The receiver got Rs 37,786 in the previous 24 hours.","The receiver is a person, not a merchant.",The receiver has 11 earlier successful receipts.
+T0095328,0.908618278841558,0.660377358490566,REVIEW,"The payment amount is Rs 3,197.","The receiver is a person, not a merchant.","The payer received Rs 3,427 in the previous hour."
+T0095366,0.7757627420517579,0.4375,REVIEW,"The payment amount is Rs 4,693.",The receiver has 11 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0095523,0.8514783346345766,0.660377358490566,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 2,568.",The amount is 0.9 times the money the payer received in the previous 24 hours.
+T0095639,0.5547811734978825,0.1891891891891892,REVIEW,The receiver has 8 earlier successful receipts.,"The receiver is a person, not a merchant.","The payment amount is Rs 1,467."
+T0095643,0.640037045997776,0.1891891891891892,REVIEW,"The payment amount is Rs 17,500.",The receiver has 12 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0095699,0.5552967739915335,0.1891891891891892,REVIEW,"The receiver got Rs 1,434 in the previous 24 hours.",The payer's previous attempt was 38 seconds earlier.,"The payment amount is Rs 1,432."
+T0095703,0.8176611415028633,0.4375,REVIEW,"The payment amount is Rs 3,446.",The receiver has 9 earlier successful receipts.,The payment type is P2P.
+T0095792,0.7341879656786447,0.3448275862068966,REVIEW,"The payment amount is Rs 4,978.",The receiver has 15 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0095798,0.7941062427932982,0.4375,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 4,926.",The payment type is P2P.
+T0095811,0.5654859876506203,0.1891891891891892,REVIEW,"The payment amount is Rs 2,100.",The receiver has 19 earlier successful receipts.,"The receiver got Rs 2,742 in the previous 24 hours."
+T0095822,0.9585296437959685,0.84,BLOCK,"The payment amount is Rs 3,958.","The receiver got Rs 4,978 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0095826,0.9648780262646445,0.8447484008468668,BLOCK,"The payment amount is Rs 3,511.","The receiver is a person, not a merchant.","The receiver got Rs 2,568 in the previous 24 hours."
+T0095881,0.5768520493649247,0.1891891891891892,REVIEW,"The payment amount is Rs 2,919.","The receiver is a person, not a merchant.",The payer first used this device 1553 minutes ago.
+T0095966,0.7716296085162864,0.4375,REVIEW,The receiver has 14 earlier successful receipts.,"The receiver is a person, not a merchant.","The payment amount is Rs 1,254."
+T0095968,0.9274551716224105,0.7727272727272727,REVIEW,"The payment amount is Rs 2,100.","The receiver is a person, not a merchant.",The payer's previous attempt was 51 seconds earlier.
+T0095969,0.9536423527287394,0.84,REVIEW,"The receiver got Rs 3,354 in the previous 24 hours.","The payment amount is Rs 2,700.","The receiver is a person, not a merchant."
+T0095971,0.6203127166918604,0.1891891891891892,REVIEW,"The payment amount is Rs 2,630.","The receiver is a person, not a merchant.",The receiver's account is 181 days old.
+T0096046,0.6791886841579693,0.1891891891891892,REVIEW,The receiver has 9 earlier successful receipts.,"The payment amount is Rs 8,447.","The receiver is a person, not a merchant."
+T0096192,0.7992346512761279,0.4375,REVIEW,"The payment amount is Rs 12,187.",The receiver has 12 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0096253,0.559388743948787,0.1891891891891892,REVIEW,"The payment amount is Rs 9,672.",The receiver has 10 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0096295,0.9054052560105931,0.660377358490566,REVIEW,"The payment amount is Rs 2,410.",The receiver has 10 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0096298,0.982455416721858,1.0,BLOCK,"The payment amount is Rs 3,400.","The receiver got Rs 2,410 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0096300,0.8792801291097732,0.660377358490566,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 2,070.",The amount is 0.4 times the money the payer received in the previous 24 hours.
+T0096338,0.6378386967891546,0.1891891891891892,REVIEW,"The payment amount is Rs 5,000.",The receiver has 11 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0096349,0.7265225176188586,0.3448275862068966,REVIEW,"The payment amount is Rs 11,435.","The receiver is a person, not a merchant.",The receiver has 8 earlier successful receipts.
+T0096425,0.6942830876311414,0.3448275862068966,REVIEW,"The payment amount is Rs 4,683.",The receiver has 9 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0096438,0.6072225075944582,0.1891891891891892,REVIEW,"The payment amount is Rs 3,500.",The receiver has 9 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0096524,0.6732761278768672,0.1891891891891892,REVIEW,"The payment amount is Rs 27,706.",The receiver has 12 earlier successful receipts.,The payment type is P2P.
+T0096595,0.6885567777805564,0.3448275862068966,REVIEW,"The receiver is a person, not a merchant.",The receiver has 10 earlier successful receipts.,The payment type is P2P.
+T0096621,0.6140650150562321,0.1891891891891892,REVIEW,"The payment amount is Rs 5,678.",The receiver has 7 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0096623,0.9736711715182825,0.9130434782608695,BLOCK,"The payment amount is Rs 22,500.","The receiver got Rs 5,000 in the previous 24 hours.",The payer's previous attempt was 452 seconds earlier.
+T0096624,0.828238939991923,0.4375,REVIEW,"The payment amount is Rs 4,825.","The receiver is a person, not a merchant.","The payer received Rs 27,500 in the previous hour."
+T0096634,0.8171357887367717,0.4375,REVIEW,"The payment amount is Rs 21,788.","The receiver is a person, not a merchant.","The payer received Rs 22,500 in the previous hour."
+T0096677,0.617634250748224,0.1891891891891892,REVIEW,"The payment amount is Rs 2,100.","The receiver is a person, not a merchant.",The receiver has 7 earlier successful receipts.
+T0096682,0.7149437549772242,0.3448275862068966,REVIEW,The receiver has 19 earlier successful receipts.,"The receiver is a person, not a merchant.",The payment type is P2P.
+T0096752,0.9015937983591423,0.660377358490566,REVIEW,The receiver's account is 155 days old.,"The receiver got Rs 2,070 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0096769,0.9752345486652367,0.9130434782608695,BLOCK,"The payment amount is Rs 13,273.","The receiver got Rs 3,116 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0096783,0.69605130709514,0.3448275862068966,REVIEW,The receiver has 25 earlier successful receipts.,"The payment amount is Rs 3,858.","The receiver is a person, not a merchant."
+T0096820,0.6941562948497265,0.3448275862068966,REVIEW,The receiver has 10 earlier successful receipts.,"The receiver is a person, not a merchant.",The payment type is P2P.
+T0096908,0.5606215037404506,0.1891891891891892,REVIEW,"The receiver is a person, not a merchant.",The receiver has 24 earlier successful receipts.,The receiver's account is 157 days old.
+T0096947,0.7780917249774755,0.4375,REVIEW,The receiver has 12 earlier successful receipts.,"The payment amount is Rs 6,922.","The receiver is a person, not a merchant."
+T0097061,0.8598027675554659,0.660377358490566,REVIEW,"The payment amount is Rs 8,559.",The receiver has 9 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0097101,0.580676620042827,0.1891891891891892,REVIEW,"The payment amount is Rs 14,361.",The receiver has 14 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0097301,0.90307099083518,0.660377358490566,REVIEW,"The payment amount is Rs 4,865.",The receiver has 11 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0097487,0.5407242774344918,0.1891891891891892,REVIEW,"The payment amount is Rs 3,389.",The receiver has 12 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0097488,0.7457710374258673,0.3448275862068966,REVIEW,"The payment amount is Rs 3,278.",The receiver has 13 earlier successful receipts.,The payment type is P2P.
+T0097492,0.669423630208424,0.1891891891891892,REVIEW,"The payment amount is Rs 8,804.",The receiver has 9 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0097498,0.9297094574993476,0.7727272727272727,REVIEW,"The payment amount is Rs 3,238.","The receiver is a person, not a merchant.",The amount is 1.0 times the money the payer received in the previous 24 hours.
+T0097520,0.6617957954058562,0.1891891891891892,REVIEW,The receiver has 9 earlier successful receipts.,"The receiver is a person, not a merchant.",The payment type is P2P.
+T0097530,0.9334981785802874,0.7727272727272727,REVIEW,The receiver has 12 earlier successful receipts.,"The receiver is a person, not a merchant.","The payment amount is Rs 2,115."
+T0097598,0.8997103013683664,0.660377358490566,REVIEW,"The payment amount is Rs 4,700.",The receiver has 10 earlier successful receipts.,"The receiver got Rs 8,804 in the previous 24 hours."
+T0097695,0.8930982386589947,0.660377358490566,REVIEW,"The payment amount is Rs 9,071.","The receiver is a person, not a merchant.",This device is new for this payer.
+T0097696,0.9900133065214489,1.0,BLOCK,"The payment amount is Rs 5,437.",The payer first used this device 1 minute ago.,"The receiver is a person, not a merchant."
+T0097697,0.9863985373324339,1.0,BLOCK,"The payment amount is Rs 6,512.",The payer first used this device 3 minutes ago.,"The receiver is a person, not a merchant."
+T0097698,0.9905622061771505,1.0,BLOCK,"The payment amount is Rs 49,999.","The receiver is a person, not a merchant.",The payer first used this device 3 minutes ago.
+T0097699,0.9920966124868695,1.0,BLOCK,"The payment amount is Rs 12,431.",The payer first used this device 10 minutes ago.,"The receiver is a person, not a merchant."
+T0097700,0.8947185856844748,0.660377358490566,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 44,167.",The amount is 0.9 times the money the payer received in the previous 24 hours.
+T0097711,0.7459476236361311,0.3448275862068966,REVIEW,"The payment amount is Rs 3,396.","The receiver is a person, not a merchant.",The receiver has 7 earlier successful receipts.
+T0097785,0.895103569292825,0.660377358490566,REVIEW,"The payment amount is Rs 4,639.","The receiver is a person, not a merchant.",The amount is 0.9 times the money the payer received in the previous 24 hours.
+T0097866,0.7885816578623137,0.4375,REVIEW,"The payment amount is Rs 6,954.","The receiver is a person, not a merchant.",The receiver has 7 earlier successful receipts.
+T0097976,0.6488439943802163,0.1891891891891892,REVIEW,The payer first used this device 3 minutes ago.,"The receiver is a person, not a merchant.",The payer's previous attempt was 235 seconds earlier.
+T0097991,0.7025205001689353,0.3448275862068966,REVIEW,The receiver has 13 earlier successful receipts.,"The receiver is a person, not a merchant.","The payment amount is Rs 2,094."
+T0098080,0.7060867372331932,0.3448275862068966,REVIEW,"The payment amount is Rs 7,718.",The receiver has 12 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0098303,0.7321647436385201,0.3448275862068966,REVIEW,The receiver has 9 earlier successful receipts.,"The receiver is a person, not a merchant.",The payment type is P2P.
+T0098314,0.872667075597387,0.660377358490566,REVIEW,"The payment amount is Rs 15,000.",The receiver has 17 earlier successful receipts.,The payment type is P2P.
+T0098388,0.6020538438686993,0.1891891891891892,REVIEW,"The payment amount is Rs 9,909.",The receiver has 10 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0098489,0.5447330971647144,0.1891891891891892,REVIEW,"The payment amount is Rs 3,577.",The receiver has 10 earlier successful receipts.,The payer's previous attempt was 1988 seconds earlier.
+T0098510,0.6831517795140574,0.1891891891891892,REVIEW,The receiver has 15 earlier successful receipts.,"The payment amount is Rs 1,936.","The receiver is a person, not a merchant."
+T0098554,0.9640417933007099,0.84,BLOCK,The receiver has 10 earlier successful receipts.,"The payment amount is Rs 4,260.","The receiver is a person, not a merchant."
+T0098556,0.9921052488098805,1.0,BLOCK,"The payment amount is Rs 6,385.","The receiver is a person, not a merchant.",The payer first used this device 1 minute ago.
+T0098557,0.9853272047808115,1.0,BLOCK,The payer first used this device 2 minutes ago.,"The receiver is a person, not a merchant.",The payment was started by vpa id.
+T0098561,0.9903691591533145,1.0,BLOCK,"The payment amount is Rs 3,182.","The receiver is a person, not a merchant.",The payer first used this device 5 minutes ago.
+T0098564,0.984024487761874,1.0,BLOCK,"The payment amount is Rs 9,999.","The receiver is a person, not a merchant.",The payer's previous attempt was 114 seconds earlier.
+T0098569,0.9011244598434042,0.660377358490566,REVIEW,"The payment amount is Rs 9,293.","The receiver is a person, not a merchant.",The amount is 0.7 times the money the payer received in the previous 24 hours.
+T0098576,0.9872024454618091,1.0,BLOCK,"The receiver got Rs 13,183 in the previous 24 hours.","The receiver is a person, not a merchant.","The payment amount is Rs 4,257."
+T0098613,0.8008940021345179,0.4375,REVIEW,"The payment amount is Rs 3,871.","The receiver is a person, not a merchant.",The amount is 0.2 times the money the payer received in the previous 24 hours.
+T0098614,0.7057707680148944,0.3448275862068966,REVIEW,"The receiver is a person, not a merchant.",The receiver's account is 172 days old.,The payment was started by vpa id.
+T0098666,0.6668492197716173,0.1891891891891892,REVIEW,"The receiver is a person, not a merchant.",The receiver has 6 earlier successful receipts.,The receiver's account is 173 days old.
+T0098672,0.8769078017099934,0.660377358490566,REVIEW,"The receiver is a person, not a merchant.",The payer's previous attempt was 510 seconds earlier.,"The payment amount is Rs 1,416."
+T0098825,0.7735820109940293,0.4375,REVIEW,The receiver has 16 earlier successful receipts.,"The payment amount is Rs 4,406.","The receiver is a person, not a merchant."
+T0098887,0.9210575204772977,0.7727272727272727,REVIEW,"The payment amount is Rs 4,300.",The receiver has 12 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0098892,0.9525354799978393,0.84,REVIEW,"The receiver is a person, not a merchant.",The amount is 0.9 times the money the payer received in the previous 24 hours.,"The payment amount is Rs 3,850."
+T0098898,0.7915237611051061,0.4375,REVIEW,"The receiver is a person, not a merchant.","The receiver got Rs 4,300 in the previous 24 hours.",The receiver has 13 earlier successful receipts.
+T0098903,0.7908165811874474,0.4375,REVIEW,"The receiver got Rs 17,441 in the previous 24 hours.",The receiver has 14 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0098905,0.9097195685050278,0.660377358490566,REVIEW,"The receiver got Rs 18,641 in the previous 24 hours.","The receiver is a person, not a merchant.",The receiver has 15 earlier successful receipts.
+T0098906,0.9476180519662314,0.7727272727272727,REVIEW,"The receiver got Rs 20,227 in the previous 24 hours.","The payment amount is Rs 2,054.","The receiver is a person, not a merchant."
+T0098908,0.7488425425723192,0.3448275862068966,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 1,430.","The payer received Rs 4,840 in the previous hour."
+T0098916,0.9416030394344277,0.7727272727272727,REVIEW,"The payment amount is Rs 3,100.",The receiver has 10 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0098917,0.7763747496148339,0.4375,REVIEW,"The payment amount is Rs 3,100.",The receiver has 10 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0098946,0.9840488575952135,1.0,BLOCK,"The payment amount is Rs 12,385.","The receiver is a person, not a merchant.",The receiver has 8 earlier successful receipts.
+T0099124,0.7469209367553319,0.3448275862068966,REVIEW,"The payment amount is Rs 19,069.",The receiver has 12 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0099280,0.6050676113210384,0.1891891891891892,REVIEW,"The payment amount is Rs 7,108.",The receiver has 9 earlier successful receipts.,The payment type is P2P.
+T0099597,0.7392554297355849,0.3448275862068966,REVIEW,"The payment amount is Rs 15,171.",The receiver has 10 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0099615,0.6917635801662354,0.3448275862068966,REVIEW,"The payment amount is Rs 15,500.",The receiver has 14 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0099639,0.5834595850356592,0.1891891891891892,REVIEW,"The payment amount is Rs 4,804.","The receiver is a person, not a merchant.",The payment type is P2P.
+T0099646,0.9314883849739406,0.7727272727272727,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 3,100.",The receiver has 18 earlier successful receipts.
+T0099656,0.9768948593634695,0.9130434782608695,BLOCK,"The payment amount is Rs 5,226.","The receiver is a person, not a merchant.","The receiver got Rs 3,100 in the previous 24 hours."
+T0099668,0.9829209691406542,1.0,BLOCK,"The payment amount is Rs 13,500.","The receiver got Rs 8,326 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0099678,0.8043447859979773,0.4375,REVIEW,"The payment amount is Rs 3,027.","The receiver is a person, not a merchant.","The payer received Rs 21,826 in the previous hour."
+T0099683,0.9117985136586333,0.660377358490566,REVIEW,"The payment amount is Rs 5,005.","The receiver is a person, not a merchant.","The payer received Rs 18,726 in the previous hour."
+T0099685,0.9819613262349103,1.0,BLOCK,"The receiver got Rs 21,826 in the previous 24 hours.","The payment amount is Rs 9,500.","The receiver is a person, not a merchant."
+T0099694,0.9695669465974889,0.9130434782608695,BLOCK,"The payment amount is Rs 8,294.","The receiver is a person, not a merchant.","The payer received Rs 23,000 in the previous hour."
+T0099699,0.979112665117756,0.9130434782608695,BLOCK,"The payment amount is Rs 12,413.","The receiver got Rs 8,294 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0099701,0.663582026348364,0.1891891891891892,REVIEW,"The payment amount is Rs 2,711.",The receiver has 9 earlier successful receipts.,"The receiver is a person, not a merchant."
+T0099703,0.6291685071757085,0.1891891891891892,REVIEW,The receiver has 17 earlier successful receipts.,"The receiver is a person, not a merchant.",The payment type is P2P.
+T0099705,0.8939956633826288,0.660377358490566,REVIEW,"The payment amount is Rs 1,920.","The receiver is a person, not a merchant.",The receiver has 18 earlier successful receipts.
+T0099707,0.9706016664069333,0.9130434782608695,BLOCK,"The payment amount is Rs 2,675.","The receiver got Rs 2,926 in the previous 24 hours.","The receiver is a person, not a merchant."
+T0099712,0.7225543747901189,0.3448275862068966,REVIEW,"The payer received Rs 5,601 in the previous hour.","The receiver is a person, not a merchant.",The receiver has 18 earlier successful receipts.
+T0099716,0.8616056388425536,0.660377358490566,REVIEW,"The receiver is a person, not a merchant.","The payer received Rs 5,601 in the previous hour.",The amount is 0.3 times the money the payer received in the previous 24 hours.
+T0099732,0.964216215228331,0.84,BLOCK,"The receiver is a person, not a merchant.","The receiver got Rs 31,326 in the previous 24 hours.",The receiver has 22 earlier successful receipts.
+T0099734,0.991264221968583,1.0,BLOCK,"The receiver got Rs 31,328 in the previous 24 hours.","The receiver is a person, not a merchant.","The payment amount is Rs 26,144."
+T0099738,0.9906854588078241,1.0,BLOCK,"The receiver got Rs 57,472 in the previous 24 hours.","The receiver is a person, not a merchant.","The payment amount is Rs 6,712."
+T0099748,0.9130406779921793,0.660377358490566,REVIEW,"The receiver is a person, not a merchant.","The payment amount is Rs 6,578.","The payer received Rs 32,858 in the previous hour."
+T0099756,0.9410401520858985,0.7727272727272727,REVIEW,"The payment amount is Rs 25,280.","The receiver is a person, not a merchant.","The payer received Rs 32,858 in the previous hour."
+T0099761,0.916694279641161,0.7727272727272727,REVIEW,The receiver has 24 earlier successful receipts.,"The payment amount is Rs 13,612.","The receiver is a person, not a merchant."
+T0099840,0.6876888014405446,0.25614514716737974,REVIEW,"The payment amount is Rs 2,500.","The receiver is a person, not a merchant.",The receiver has 6 earlier successful receipts.
