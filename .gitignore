@@ -1,4 +1,7 @@
 .venv/
 __pycache__/
-models/
+models/*
+!models/chosen_model.joblib
+!models/decision.json
+!models/calibrator.joblib
 *.parquet

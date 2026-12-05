@@ -1,0 +1,6 @@
+{
+  "block_threshold": 0.9555120770649708,
+  "alert_threshold": 0.5351012947498401,
+  "block_budget": 0.005,
+  "alert_budget": 0.02
+}

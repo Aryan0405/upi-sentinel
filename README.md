@@ -75,7 +75,8 @@ pytest                    # needs the files built above
 streamlit run app/streamlit_app.py
 ```
 
-- `models/` and `data/features.parquet` are not in the repository, so build them before running the tests or the app.
+- The three model files the app needs are committed, so the app runs without building anything. `data/features.parquet` is not committed, so run the commands above before `pytest`.
+- `src.train` and `src.evaluate` overwrite the committed model files. Commit them again only if the change is intended.
 - `python -m src.evaluate` writes `reports/dryrun/`, which does not need to be committed.
 - `python -m src.evaluate --final` produced the test results. It refuses to run while `reports/results.md` exists, so that the test set is not re-scored casually.
 
@@ -179,5 +180,5 @@ src/                 load, features, train, anomaly, cluster, evaluate, explain,
 app/                 Streamlit app
 tests/               data, feature and scoring tests
 reports/             results and plots
-models/              built locally, not committed
+models/              trained model, thresholds and calibrator used by the app
 ```
