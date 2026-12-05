@@ -161,7 +161,7 @@ Recall by fraud type (`true_is_fraud`, any alert):
 
 **Evaluation**
 - April was used for early stopping, model choice, thresholds and calibration, so validation figures are optimistic.
-- The test set was scored once by an AI reviewer, by accident, before the official run. No code, model or threshold used in the evaluation was changed afterwards.
+- The test set was scored once by accident before the official run. No code, model or threshold used in the evaluation was changed afterwards.
 - False alarm rates differ between cities. The counts are small and there are no per-city intervals, so this neither shows nor rules out bias.
 
 **Explanations and app**
@@ -181,7 +181,3 @@ tests/               data, feature and scoring tests
 reports/             results and plots
 models/              built locally, not committed
 ```
-
-## How this was built
-
-This project was built with AI assistance. A coding agent (Kilo Code with free models) wrote much of the earlier pipeline. Claude reviewed the work and wrote the explanation module, the scoring module and its tests, the app and this README, and fixed parts of the evaluation code.
